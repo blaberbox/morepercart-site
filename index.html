@@ -155,12 +155,21 @@
 
 <script>
 {
-  const f=document.getElementById('wlf'),m=document.getElementById('wlm');
-  f.addEventListener('submit',e=>{
+  const f=document.getElementById('wlf'),m=document.getElementById('wlm'),b=f.querySelector('button');
+  const URL='https://docs.google.com/forms/d/e/1FAIpQLSd0ihhaeSlCiiqdRxm34T7YAM1XI5jyKzQGVKcdU7XZFpXVbQ/formResponse';
+  f.addEventListener('submit',async e=>{
     e.preventDefault();
     const v=document.getElementById('em').value.trim();
-    m.textContent='Opening your email app to send your request to help@morepercart.com. If nothing opens, email us there directly.';
-    location.href='mailto:help@morepercart.com?subject='+encodeURIComponent('Waitlist')+'&body='+encodeURIComponent('Please add me to the MorePerCart waitlist: '+v);
+    b.disabled=true;b.textContent='Joining…';
+    try{
+      await fetch(URL,{method:'POST',mode:'no-cors',body:new URLSearchParams({'entry.2084650408':v})});
+      f.style.display='none';
+      m.textContent="You're on the list! We'll email "+v+" the day MorePerCart launches.";
+      m.style.cssText='margin-top:20px;color:#fff;font-size:19px;font-weight:500';
+    }catch(err){
+      b.disabled=false;b.textContent='Join the waitlist';
+      m.textContent='Something went wrong. Please try again, or email help@morepercart.com.';
+    }
   });
 }
 </script>
