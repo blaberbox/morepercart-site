@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MorePerCart | Shopify Cart Drawer, Upsells &amp; Free Shipping Bar</title>
-<meta name="claude:search" content="Premium, clean product-launch style website for MorePerCart, a Shopify cart upsell app that raises average order value. Visitors see an interactive cart drawer demo, a grouped feature list, who it is for, how it answers common merchant complaints, a privacy promise, FAQ and a waitlist. White and soft sky-blue layout with navy bands, orange buttons and bold Outfit headlines.">
+<meta name="claude:search" content="Premium launch website for MorePerCart, a Shopify cart drawer and upsell app. Visitors try a live, clickable cart drawer demo beside the headline, then read how it works, feature cards in four groups, who it is for, a comparison against common cart-app problems, a privacy promise, FAQ and a waitlist. Clean Apple-like white and light grey layout with a black stats band, blue buttons and bold Inter headlines.">
 <meta name="description" content="Increase average order value with MorePerCart, a fast Shopify cart drawer with smart upsells, a free shipping progress bar, bundles, free gifts and one-tick add-ons. Flat monthly price. Join the waitlist.">
 <link rel="canonical" href="https://morepercart.com/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -16,65 +16,90 @@
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="MorePerCart: every cart, worth a little more"><meta name="twitter:description" content="A fast, theme-matched Shopify cart drawer with upsells, bundles and free gifts, at a flat price."><meta name="twitter:image" content="https://morepercart.com/og-image.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"MorePerCart","applicationCategory":"BusinessApplication","operatingSystem":"Shopify","url":"https://morepercart.com/","description":"A fast, theme-matched Shopify cart drawer with upsells, bundles, free gifts and a free shipping progress bar, at a flat monthly price.","publisher":{"@type":"Organization","name":"MorePerCart","email":"help@morepercart.com","url":"https://morepercart.com/"}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+<script>document.documentElement.classList.add('js')</script>
 <header class="top"><div class="wrap">
   <a class="logo" href="/" aria-label="MorePerCart home"><svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><path d="M3 6h4l3.2 14.2a2 2 0 0 0 2 1.6h11.6a2 2 0 0 0 2-1.5L28 11H9" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="13" cy="27" r="2.2" fill="currentColor"/><circle cx="23" cy="27" r="2.2" fill="currentColor"/><path d="M18.5 4.5v8M14.5 8.5h8" stroke="#ff7a1a" stroke-width="2.8" stroke-linecap="round"/></svg><span>More<b>Per</b>Cart</span></a>
-  <nav class="main" aria-label="Main"><a href="#features">Features</a><a href="#why">Why MorePerCart</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="support.html">Support</a></nav>
+  <nav class="main" id="mainNav" aria-label="Main"><a href="#how">How it works</a><a href="#features">Features</a><a href="#why">Why us</a><a href="#faq">FAQ</a><a href="support.html">Support</a><a class="btn sm" href="#waitlist">Join the waitlist</a></nav>
 </div></header>
 
+<main>
 <style>
-.hero{background:linear-gradient(180deg,#dff0fb 0%,#eef6fc 55%,#fff 100%);text-align:center;padding-bottom:0;overflow:hidden}
-.eyebrow{display:inline-block;background:#fff;color:var(--ink);font-size:14px;font-weight:600;padding:6px 14px;border-radius:99px;box-shadow:0 0 0 1px var(--line);margin-bottom:20px}.eyebrow::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--orange);margin-right:8px;vertical-align:1px}
-.hero h1{font-size:clamp(46px,8vw,84px);letter-spacing:-.035em}.hero h1 b{color:var(--orange);font-weight:600}
-.hero .sub{font-size:clamp(21px,2.6vw,28px);font-weight:500;color:var(--ink);margin:10px auto 0;max-width:22em;letter-spacing:-.02em}
-.intro{font-size:17px;color:var(--soft);max-width:34em;margin:14px auto 0}
-.ctas{display:flex;gap:14px 28px;justify-content:center;align-items:center;flex-wrap:wrap;margin-top:24px}
-.ctas a.more{font-size:17px}
-.stage{margin:clamp(40px,6vw,64px) auto 0;max-width:460px;position:relative}
-.stage::before{content:"";position:absolute;inset:10% -45% -10%;background:radial-gradient(closest-side,rgba(79,179,232,.35),transparent);z-index:0}
-.drawer{position:relative;z-index:1;background:#fff;border-radius:28px 28px 0 0;padding:26px 26px 30px;box-shadow:0 1px 0 1px rgba(15,33,54,.04),0 40px 80px -30px rgba(15,33,54,.35);border-radius:24px 24px 0 0;text-align:left;font-size:15px}
-.drawer h3{font-size:19px;display:flex;justify-content:space-between;margin-bottom:14px}
-.drawer h3 span:last-child{color:var(--soft);font-weight:400;font-size:15px}
-.ship{font-size:14px;color:var(--soft);margin-bottom:8px}.ship b{color:var(--orange)}
-.bar{height:6px;border-radius:99px;background:#e8e8ed;overflow:hidden;margin-bottom:14px}
-.bar i{display:block;height:100%;width:72%;background:linear-gradient(90deg,var(--sky),var(--orange));border-radius:99px;animation:grow 1.8s cubic-bezier(.2,.7,.2,1)}
-@keyframes grow{from{width:15%}}
-.item{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:14px;align-items:center;padding:12px 0;border-top:1px solid #ececf0}
+.hero{position:relative;overflow:hidden;background:#f5f5f7;padding:clamp(36px,5vw,64px) max(5vw,20px) clamp(40px,5vw,64px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(28px,4vw,56px);align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--ink);font-size:14px;font-weight:600;padding:7px 14px;border-radius:99px;box-shadow:inset 0 0 0 1px var(--line),var(--shadow)}
+.pill i{width:8px;height:8px;border-radius:50%;background:#ff7a1a}
+.hero h1{font-size:clamp(38px,4.8vw,60px);letter-spacing:-.04em;margin:18px 0 0;text-wrap:initial}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,#0071e3,#42a1ec);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .copy{text-align:center}
+.hero .sub{font-size:clamp(17px,1.5vw,19px);color:var(--soft);margin:14px auto 0;max-width:32em}
+.gtiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:22px}
+.gt{background:#fff;border-radius:18px;padding:16px 14px 14px;box-shadow:0 1px 6px rgba(0,0,0,.05);display:flex;flex-direction:column;align-items:center;text-align:center}
+.gt svg{width:100%;max-width:120px;height:40px;margin:0 auto 12px}
+.gt b{font-size:15px;line-height:1.25;letter-spacing:-.01em}
+.gt span{font-size:13px;line-height:1.4;color:var(--soft);margin-top:4px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px;justify-content:center}
+.proof{display:none}
+.proof span::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--sky);margin-right:8px;vertical-align:2px}
+.stage{position:relative;padding:10px}
+.stage::after{content:"";position:absolute;inset:-6% -8%;background:radial-gradient(closest-side,rgba(0,113,227,.28),rgba(0,113,227,.08) 60%,transparent);z-index:0;pointer-events:none;animation:glow 4s ease-in-out infinite alternate}
+@keyframes glow{from{opacity:.65;transform:scale(.97)}to{opacity:1;transform:scale(1.03)}}
+.live{position:absolute;z-index:2;top:-4px;left:50%;transform:translateX(-50%);display:inline-flex;align-items:center;gap:8px;background:#1d1d1f;color:#fff;font-size:13px;font-weight:600;padding:7px 14px;border-radius:99px;box-shadow:0 8px 20px -8px rgba(0,0,0,.5);white-space:nowrap}
+.live i{width:8px;height:8px;border-radius:50%;background:#30d158;box-shadow:0 0 0 0 rgba(48,209,88,.7);animation:pulse 1.8s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(48,209,88,0)}100%{box-shadow:0 0 0 0 rgba(48,209,88,0)}}
+.stage::before{content:none}
+.drawer{position:relative;z-index:1;background:linear-gradient(#fff,#fff) padding-box,linear-gradient(140deg,#6fb4f2,#0071e3 40%,#c9e2fb 70%,#0071e3) border-box;border:2px solid transparent;border-radius:26px;padding:26px 22px 18px;box-shadow:0 0 0 6px rgba(0,113,227,.08),0 40px 90px -30px rgba(0,60,140,.45),inset 0 1px 0 rgba(255,255,255,.9);font-size:15px;max-width:460px;margin:0 auto;text-align:left}
+.drawer h3{font-size:19px;display:flex;justify-content:space-between;align-items:baseline;margin-bottom:14px}
+.drawer h3 span:last-child{color:var(--soft);font:400 14px Inter,sans-serif}
+.ship{font-size:14px;color:var(--soft);margin-bottom:8px;min-height:22px}.ship b{color:var(--ink)}
+.bar{height:7px;border-radius:99px;background:#e8eef4;overflow:hidden;margin-bottom:6px}
+.bar i{display:block;height:100%;width:44%;background:#0071e3;border-radius:99px;transition:width .6s cubic-bezier(.2,.7,.2,1)}
+.item{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:14px;align-items:center;padding:12px 0;border-top:1px solid #eef2f6}
+.item:first-child{border-top:0}
 .item small{color:var(--soft)}
-.thumb{width:56px;height:56px;border-radius:12px;display:grid;place-items:center;background:var(--alt)}
-.price{font-weight:600;white-space:nowrap}
-.up{margin-top:10px;background:var(--peach);border:1px dashed #ffb98a;border-radius:16px;padding:14px;display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:12px;align-items:center;font-size:14px}
-.up small{display:block;color:var(--soft)}
-.add{background:var(--orange);color:#fff;border-radius:980px;padding:7px 14px;font-weight:500;white-space:nowrap;font-size:14px}
-.total{display:flex;justify-content:space-between;font-weight:600;margin-top:16px;font-size:17px}
-.sample{font-size:12px;color:var(--soft);text-align:center;margin-top:12px}
-.sample button{font:inherit;color:var(--blue);background:none;border:0;padding:8px 4px;cursor:pointer;text-decoration:underline}
-.bar i{transition:width .5s cubic-bezier(.2,.7,.2,1)}
+.thumb{width:52px;height:52px;border-radius:12px;display:grid;place-items:center;background:var(--mist)}
+.price{font-weight:600;white-space:nowrap;text-align:right}
 .qty{display:flex;width:max-content;align-items:center;border:1px solid var(--line);border-radius:99px;margin-top:6px}
-.qty button{width:32px;height:32px;border:0;background:none;font-size:16px;cursor:pointer;color:var(--ink)}
+.qty button{width:30px;height:30px;border:0;background:none;font-size:16px;cursor:pointer;color:var(--ink)}
 .qty span{min-width:18px;text-align:center;font-size:14px}
-.rm{background:none;border:0;color:var(--soft);font-size:13px;text-decoration:underline;cursor:pointer;padding:6px 0 0;display:block;margin-left:auto}
-.free{color:#1a7f4b;font-weight:600}
+.rm{background:none;border:0;color:var(--faint);font-size:13px;text-decoration:underline;cursor:pointer;padding:6px 0 0;display:block;margin-left:auto}
+.free{color:#1d8a3e;font-weight:600}
 .sugh{font-weight:600;font-size:14px;margin:14px 0 8px}
-.sug{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px;border:1px solid var(--line);border-radius:14px;margin-bottom:8px;font-size:14px}
-.sug.gap{background:var(--peach);border:1px dashed #ffb98a}
-.sug .thumb{width:48px;height:48px}
-.badge{display:inline-block;background:var(--orange);color:#fff;font-size:11px;font-weight:600;padding:2px 8px;border-radius:99px;margin-bottom:3px}
+.sug{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px;border:1px solid var(--line);border-radius:14px;margin-bottom:8px;font-size:14px;transition:background .3s}
+.sug.gap{background:#f0f7ff;border:1px solid #9cc8f5}
+.sug .thumb{width:44px;height:44px;background:#fff}
+.badge{display:inline-block;background:var(--orange);color:#fff;font-size:11px;font-weight:600;padding:2px 8px;border-radius:99px;margin-bottom:4px}
 .sug small{display:block;color:var(--soft)}
 .sug select{font:inherit;font-size:13px;border:1px solid var(--line);border-radius:8px;padding:4px 6px;margin-top:4px;background:#fff;color:var(--ink)}
-.sug .add{border:0;cursor:pointer;min-height:36px}
+.add{background:var(--ink);color:#fff;border-radius:999px;padding:0 16px;min-height:36px;font-weight:600;font-size:14px;border:0;cursor:pointer}
+.sug.gap .add{background:var(--orange)}
+.total{display:flex;justify-content:space-between;font-weight:600;margin-top:14px;padding-top:14px;border-top:1px solid #eef2f6;font-size:17px}
+.sample{font-size:12px;color:var(--faint);text-align:center;margin-top:10px}
+.sample button{font:inherit;color:var(--blue);background:none;border:0;padding:8px 4px;cursor:pointer;text-decoration:underline}
 .empty{color:var(--soft);font-size:14px;padding:8px 0}
+.hero .band-b{display:none}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+
 </style>
-<section class="band hero"><div class="wrap">
-  <p class="eyebrow">Coming soon to the Shopify App Store</p>
-  <h1>More<b>Per</b>Cart</h1>
-  <p class="sub">Every cart, worth a little more.</p>
-  <p class="intro">A fast, theme-matched cart drawer with upsells, bundles and free gifts that pays for itself, at a flat price. Set up in minutes, no code.</p>
-  <div class="ctas"><a class="btn" href="#waitlist">Join the waitlist</a><a class="more" href="#demo">Try the demo</a></div>
+<section class="hero"><div class="wrap">
+  <div class="copy">
+    <span class="pill"><i></i>Coming soon to the Shopify App Store</span>
+    <h1>Every cart, worth<br><em>a little more.</em></h1>
+    <p class="sub">The fast, theme-matched Shopify cart drawer that gets shoppers to add one more item. Set up in minutes, no code.</p>
+    <div class="gtiles">
+      <div class="gt"><svg viewBox="0 0 120 44" aria-hidden="true"><rect x="2" y="18" width="116" height="8" rx="4" fill="#e8e8ed"/><rect x="2" y="18" width="84" height="8" rx="4" fill="#0071e3"/><circle cx="104" cy="22" r="13" fill="#fff" stroke="#0071e3" stroke-width="2.5"/><path d="M98 22l4 4 8-8" fill="none" stroke="#0071e3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Gets them over the line</b><span>The item that unlocks free shipping shows first.</span></div>
+      <div class="gt"><svg viewBox="0 0 120 44" aria-hidden="true"><rect x="4" y="8" width="30" height="30" rx="8" fill="#f0f7ff"/><rect x="45" y="8" width="30" height="30" rx="8" fill="#f0f7ff"/><rect x="86" y="8" width="30" height="30" rx="8" fill="#0071e3"/><path d="M101 16v14M94 23h14" stroke="#fff" stroke-width="3" stroke-linecap="round"/><path d="M12 30l7-14 7 14z" fill="#6fb4f2"/><circle cx="60" cy="23" r="7" fill="#6fb4f2"/></svg><b>Every upsell, one app</b><span>Picks, bundles, free gifts and add-ons.</span></div>
+      <div class="gt"><svg viewBox="0 0 120 44" aria-hidden="true"><path d="M60 4l16 6v11c0 10-7 17-16 20-9-3-16-10-16-20V10z" fill="#f0f7ff" stroke="#0071e3" stroke-width="2.5" stroke-linejoin="round"/><path d="M53 22l5 5 9-10" fill="none" stroke="#0071e3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 34C22 30 30 16 32 6c-12 4-20 14-22 28z" fill="#6fb4f2"/><path d="M10 34L28 12" stroke="#fff" stroke-width="1.6"/></svg><b>Feather-light and safe</b><span>Preview mode, undo and a clean uninstall.</span></div>
+      <div class="gt"><svg viewBox="0 0 120 44" aria-hidden="true"><rect x="10" y="28" width="14" height="14" rx="3" fill="#e8e8ed"/><rect x="32" y="22" width="14" height="20" rx="3" fill="#e8e8ed"/><rect x="54" y="16" width="14" height="26" rx="3" fill="#d2d2d7"/><rect x="76" y="9" width="14" height="33" rx="3" fill="#6fb4f2"/><rect x="98" y="2" width="14" height="40" rx="3" fill="#0071e3"/></svg><b>Pays for itself</b><span>See what it earns, at a flat price.</span></div>
+    </div>
+    <div class="ctas"><a class="btn" href="#waitlist">Join the waitlist</a><a class="btn ghost" href="#demo">Try the live demo</a></div>
+    <div class="proof"><span>Feather-light, loads after your page</span><span>No code, no theme edits</span><span>Never a cut of your sales</span></div>
+  </div>
   <div class="stage">
+    <span class="live"><i></i>Live demo · try it</span>
     <div class="drawer" id="demo" role="region" aria-label="Interactive demo of the MorePerCart cart drawer">
       <h3><span>Your cart</span><span id="dCount">1 item</span></h3>
       <div class="ship" id="dShip" aria-live="polite"></div>
@@ -83,194 +108,191 @@
       <p class="sugh">You may also like</p>
       <div id="dSugs"></div>
       <div class="total"><span>Subtotal</span><span class="price" id="dTotal"></span></div>
-      <div class="sample">Try it: add an item. Sample products. <button type="button" id="dReset">Reset</button></div>
+      <div class="sample">Live demo with sample products. Tap Add. <button type="button" id="dReset">Reset</button></div>
     </div>
   </div>
-</div></section>
+</div><div class="band-b"></div></section>
 
 <style>
-.dark{background:var(--navy);color:#f5f9fc;text-align:center;background-image:radial-gradient(60% 80% at 50% 0%,rgba(79,179,232,.22),transparent)}
-.dark h2{font-size:clamp(40px,6vw,64px)}
-.dark p{font-size:clamp(19px,2.2vw,24px);color:#a9bccf;max-width:30em;margin:16px auto 0}
-.stat{display:flex;justify-content:center;gap:clamp(28px,8vw,96px);flex-wrap:wrap;margin-top:48px}
-.stat div{font-size:15px;color:#a9bccf;max-width:200px;border-top:1px solid rgba(255,255,255,.15);padding-top:18px}
-.dark .fine{font-size:13px;margin-top:36px;color:#7f93a8}
-.stat b{display:block;font:600 clamp(32px,4vw,44px) Outfit,Inter,sans-serif;color:#fff;font-weight:600;letter-spacing:-.03em;margin-bottom:6px}
+.proofband{background:#000;color:#f5f5f7;padding:clamp(56px,7vw,88px) max(5vw,20px)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.stats div{border-left:1px solid rgba(255,255,255,.14);padding-left:20px;font-size:15px;color:#a1a1a6}
+.stats b{display:block;font:600 clamp(34px,4vw,48px) Inter,sans-serif;color:#fff;letter-spacing:-.03em;margin-bottom:6px;line-height:1}
+.proofband .fine{font-size:13px;color:#86868b;margin-top:28px}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
-<section class="band dark"><div class="wrap">
-  <h2>Fast enough to forget<br>it's an app.</h2>
-  <p>Offers appear right where shoppers decide, styled to match your theme. Your store stays quick.</p>
-  <div class="stat"><div><b>~7 KB</b>of script, loaded after your page</div><div><b>99–100</b>Lighthouse score in our tests</div><div><b>0</b>leftover code when you uninstall</div><div><b>Flat</b>monthly price, never a cut of your sales</div></div>
+<section class="proofband" aria-label="Speed and pricing"><div class="wrap">
+  <div class="stats rv"><div><b>Feather-light</b>one tiny script that loads after your page</div><div><b>99–100</b>Lighthouse score in our tests</div><div><b>0</b>leftover code when you uninstall</div><div><b>Flat</b>monthly price, never a share of sales</div></div>
   <p class="fine">Speed figures from our own test store. Results vary by theme.</p>
 </div></section>
 
 <style>
-.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:12px}
-.tile{background:var(--alt);border-radius:22px;padding:clamp(36px,5vw,56px) 24px 0;text-align:center;min-height:520px;display:flex;flex-direction:column;align-items:center;overflow:hidden}
-.tile h3{font-size:clamp(30px,3.6vw,40px)}
-.tile p{font-size:clamp(17px,1.8vw,21px);color:var(--ink);margin-top:8px;max-width:22em}
-.tile .art{margin-top:auto;width:100%;max-width:360px;padding-top:32px}
-.tile.w{background:var(--peach)}.tile:hover{transform:translateY(-3px);box-shadow:0 20px 40px -24px rgba(15,33,54,.35)}.tile{transition:transform .3s,box-shadow .3s}
-@media(max-width:760px){.tiles{grid-template-columns:minmax(0,1fr)}.tile{min-height:440px}}
+.head{max-width:720px;margin:0 auto 32px;text-align:center}
+.head h2{font-size:clamp(34px,4.4vw,52px)}
+.head p{font-size:19px;color:var(--soft);margin-top:14px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;counter-reset:s}
+.step{background:var(--mist);border-radius:18px;padding:22px}
+.step b{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#fff;color:#0071e3;font:600 18px Inter,sans-serif;box-shadow:var(--shadow);margin-bottom:12px}
+.step h3{font-size:19px;margin-bottom:6px}.step p{color:var(--soft)}
+@media(max-width:760px){.steps{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section id="features" class="tiles" aria-label="Features">
-  <div class="tile">
-    <h3>Gets them over the line</h3><p>The item that unlocks free shipping or a gift shows first, with a badge.</p>
-    <svg class="art" viewBox="0 0 360 200" aria-hidden="true"><rect x="40" y="20" width="280" height="200" rx="26" fill="#fff"/><rect x="66" y="50" width="56" height="56" rx="14" fill="#eef6fc"/><rect x="138" y="62" width="110" height="12" rx="6" fill="#0f2136"/><rect x="138" y="84" width="70" height="10" rx="5" fill="#c7c7cc"/><rect x="66" y="126" width="228" height="64" rx="18" fill="#eef6fc"/><circle cx="102" cy="158" r="18" fill="#f2b33d"/><rect x="132" y="148" width="80" height="10" rx="5" fill="#0f2136"/><rect x="236" y="144" width="46" height="28" rx="14" fill="#ff6b1a"/></svg>
+<section class="band" id="how"><div class="wrap">
+  <div class="head rv"><span class="label">How it works</span><h2>Live in three calm steps.</h2><p>No developer, no theme edits, and nothing your shoppers see until you're ready.</p></div>
+  <div class="steps rv">
+    <div class="step"><b>1</b><h3>Install from Shopify</h3><p>Add MorePerCart from the App Store and turn on the drawer in your theme editor.</p></div>
+    <div class="step"><b>2</b><h3>Set up in preview</h3><p>Match your theme in one click and add your offers. Only you see it while you test.</p></div>
+    <div class="step"><b>3</b><h3>Go live and watch</h3><p>Switch it on for shoppers, see the revenue it adds, and undo any change.</p></div>
   </div>
-  <div class="tile w">
-    <h3>Free-shipping goal</h3><p>Show how close they are, and what gets them there.</p>
-    <svg class="art" viewBox="0 0 360 200" aria-hidden="true"><text x="180" y="62" text-anchor="middle" font-family="Inter,sans-serif" font-size="56" font-weight="600" fill="#0f2136" letter-spacing="-2">$14 away</text><rect x="40" y="96" width="280" height="12" rx="6" fill="#e8e8ed"/><rect x="40" y="96" width="200" height="12" rx="6" fill="#4fb3e8"/><circle cx="320" cy="102" r="22" fill="#fff" stroke="#e8e8ed" stroke-width="2"/><path d="M309 102l7 7 14-15" stroke="#ff7a1a" stroke-width="4" fill="none" stroke-linecap="round"/><rect x="40" y="140" width="280" height="80" rx="22" fill="#eef6fc"/></svg>
-  </div>
-  <div class="tile w">
-    <h3>Bought together</h3><p>Bundle-style picks from what your customers really buy.</p>
-    <svg class="art" viewBox="0 0 360 200" aria-hidden="true"><rect x="36" y="40" width="120" height="150" rx="24" fill="#eef6fc"/><rect x="204" y="40" width="120" height="150" rx="24" fill="#eef6fc"/><path d="M76 86l12-9h24l12 9 15 15-12 12-9-6v48H70v-48l-9 6-12-12z" fill="#ff9a52"/><path d="M240 80h48l7 80h-23l-7-40-7 40h-25z" fill="#6fa8dc"/><circle cx="180" cy="115" r="18" fill="#fff"/><path d="M180 106v18M171 115h18" stroke="#0f2136" stroke-width="3.5" stroke-linecap="round"/></svg>
-  </div>
-  <div class="tile">
-    <h3>Pays for itself</h3><p>See the revenue your offers add, next to what the plan costs.</p>
-    <svg class="art" viewBox="0 0 360 200" aria-hidden="true"><rect x="40" y="20" width="280" height="200" rx="26" fill="#fff"/><rect x="66" y="48" width="90" height="10" rx="5" fill="#c7c7cc"/><text x="66" y="96" font-family="Inter,sans-serif" font-size="30" font-weight="600" fill="#0f2136" letter-spacing="-1">Paid for itself</text><rect x="70" y="150" width="26" height="40" rx="6" fill="#d2d2d7"/><rect x="110" y="136" width="26" height="54" rx="6" fill="#d2d2d7"/><rect x="150" y="124" width="26" height="66" rx="6" fill="#d2d2d7"/><rect x="190" y="112" width="26" height="78" rx="6" fill="#4fb3e8"/><rect x="230" y="100" width="26" height="90" rx="6" fill="#ff6b1a"/></svg>
-  </div>
-</section>
-
-<style>
-.all{text-align:center}
-.all h2,.why h2,.faq h2{font-size:clamp(34px,4.6vw,52px)}
-.all .lede,.why .lede{font-size:19px;color:var(--soft);max-width:32em;margin:12px auto 0}
-.gh{font-size:15px;font-family:Inter,sans-serif;font-weight:600;color:var(--orange);text-align:left;margin:44px 0 14px;letter-spacing:0}
-.fgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;text-align:left}
-.fc{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px}
-.fc h3{font-size:18px;margin-bottom:6px}.fc h3::before{content:"";display:block;width:22px;height:4px;border-radius:2px;background:var(--orange);margin-bottom:14px}
-.fc p{font-size:15px;color:var(--soft)}
-.fgrid.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
-@media(max-width:960px){.fgrid,.fgrid.c3{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:520px){.fgrid,.fgrid.c3{grid-template-columns:minmax(0,1fr)}}
-.why{background:var(--alt)}
-.why .wrap{max-width:900px}
-.why h2,.why .lede{text-align:center}
-.wlist{margin-top:36px;background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 30px 60px -40px rgba(15,33,54,.4)}
-.wr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:8px 28px;padding:18px 24px;border-top:1px solid var(--line)}
-.wr:first-child{border-top:0}
-.wr .q{color:var(--soft);text-decoration:line-through;text-decoration-color:rgba(255,107,26,.6)}
-.wr .a{font-weight:500}.wr .a::before{content:"✓ ";color:var(--orange);font-weight:700}
-@media(max-width:640px){.wr{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band all" id="all"><div class="wrap">
-  <h2>Everything to raise order value.</h2>
-  <p class="lede">One app for the cart, the product page and the thank-you page, with the tools to prove it works.</p>
-  <h3 class="gh">Sell more</h3><div class="fgrid"><div class="fc"><h3>Gap-closer suggestions</h3><p>When a shopper is close to free shipping or a gift, the item that gets them there shows first, with an “Unlocks free shipping” badge.</p></div><div class="fc"><h3>Free-shipping bar</h3><p>Shows how close shoppers are, in their own currency, and celebrates when they get there.</p></div><div class="fc"><h3>You may also like</h3><p>In the cart and on product pages. Your pairings first, then what your customers really buy together.</p></div><div class="fc"><h3>Size and colour pickers</h3><p>Shoppers choose the right variant right on the suggestion, so no wrong size is ever forced on them.</p></div><div class="fc"><h3>Bundles & quantity breaks</h3><p>Fixed or mix-and-match bundles and buy-more-save-more deals, applied automatically at checkout.</p></div><div class="fc"><h3>Free gift tiers</h3><p>Up to 3 spend levels. The gift is added, swapped or removed automatically, and stays free with discount codes.</p></div><div class="fc"><h3>One-tick add-ons</h3><p>Gift wrap, shipping protection or a donation, added with a single checkbox.</p></div><div class="fc"><h3>Thank-you page offer</h3><p>One more offer after checkout, while shoppers are happiest.</p></div><div class="fc"><h3>Sticky add to cart</h3><p>A slim bar on phones that appears once the main button scrolls away.</p></div><div class="fc"><h3>Honest ship-by line</h3><p>“Order within 2h to ship today”, from your real cutoff time. No fake countdowns.</p></div><div class="fc"><h3>Smart rules</h3><p>Show offers by cart total, device, country or traffic source.</p></div><div class="fc"><h3>Discount code box</h3><p>Shoppers apply codes in the cart and see what they saved. Codes don't stack with bundle deals unless you allow it.</p></div></div><h3 class="gh">Look like your brand</h3><div class="fgrid"><div class="fc"><h3>Match my theme</h3><p>One click copies your theme's colours, buttons and corners. Fine-tune with a live preview.</p></div><div class="fc"><h3>Your fonts and layouts</h3><p>Theme, sans or serif font; cards, list or carousel; open from the left or right.</p></div><div class="fc"><h3>Every word editable</h3><p>Change any text, and translate it for each store language. 7 shopper languages built in.</p></div><div class="fc"><h3>Accessible</h3><p>Keyboard and screen-reader friendly, with large touch targets and reduced motion.</p></div></div><h3 class="gh">Peace of mind</h3><div class="fgrid c3"><div class="fc"><h3>Try it in preview</h3><p>Only you see MorePerCart until you switch it on for shoppers.</p></div><div class="fc"><h3>Undo for your store</h3><p>Restore any of your last 15 saved settings with one click.</p></div><div class="fc"><h3>Store health alerts</h3><p>We tell you if the drawer is switched off or offers stop showing, before you lose sales. Missing settings are fixed automatically.</p></div><div class="fc"><h3>Safety net</h3><p>If anything ever goes wrong, your theme's own cart takes over, so no sale is lost.</p></div><div class="fc"><h3>Clean uninstall</h3><p>Built only with Shopify theme app extensions. Nothing is left in your theme.</p></div><div class="fc"><h3>Admin in 4 languages</h3><p>Use MorePerCart in English, Spanish, French or German.</p></div></div><h3 class="gh">Proof it pays</h3><div class="fgrid"><div class="fc"><h3>Pays-for-itself view</h3><p>Revenue from your offers in the last 30 days, next to what your plan costs.</p></div><div class="fc"><h3>Revenue dashboard</h3><p>Orders with offers, average order with and without them, and each offer's add rate.</p></div><div class="fc"><h3>A/B testing</h3><p>Hold out a share of carts, or test two versions, to measure the real lift.</p></div><div class="fc"><h3>CSV export & Klaviyo</h3><p>Download every offer's results, and send “added to cart” events to Klaviyo.</p></div></div>
 </div></section>
 
 <style>
-.who .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.feat{background:#f5f5f7}
+.gal{margin-top:36px}
+.galhd{margin-bottom:12px}
+.galhd h3{font-size:22px}
+.track{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.card{background:#fff;border-radius:18px;padding:18px 18px 20px;box-shadow:0 1px 6px rgba(0,0,0,.05)}
+.card h4{display:flex;align-items:center;gap:10px;font:600 16px Inter,sans-serif;letter-spacing:-.01em;margin:0 0 6px;line-height:1.25}
+.card .ic{flex:none;display:grid;place-items:center;width:32px;height:32px;border-radius:10px;background:#f0f7ff;color:#0071e3}
+.card .ic svg{width:18px;height:18px}
+.card p{font-size:14px;line-height:1.5;color:var(--soft)}
+@media(max-width:1000px){.track{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:720px){.track{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:440px){.track{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band feat" id="features"><div class="wrap">
+  <div class="head rv"><span class="label">Features</span><h2>Everything to raise order value.</h2><p>One app for the cart, the product page and the thank-you page, with the tools to prove it works.</p></div>
+  <div class="gal" id="g1">
+    <div class="galhd"><h3>Sell more</h3></div>
+    <ul class="track" aria-label="Sell more features"><li class="card"><h4><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h3l2 9h9l2-7H8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="19" r="1.6" fill="currentColor"/><circle cx="17" cy="19" r="1.6" fill="currentColor"/></svg></span>Gap-closer suggestions</h4><p>When a shopper is close to free shipping or a gift, the item that gets them there shows first, with an “Unlocks free shipping” badge.</p></li><li class="card"><h4><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h3l2 9h9l2-7H8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="19" r="1.6" fill="currentColor"/><circle cx="17" cy="19" r="1.6" fill="currentColor"/></svg></span>Free-shipping bar</h4><p>Shows how close shoppers are, in their own currency, and celebrates when they get there.</p></li><li class="card"><h4><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h3l2 9h9l2-7H8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="19" r="1.6" fill="currentColor"/><circle cx="17" cy="19" r="1.6" fill="currentColor"/></svg></span>You may also like</h4><p>In the cart and on product pages. Your pairings first, then what your customers really buy together.</p></li><li class="card"><h4><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h3l2 9h9l2-7H8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="19" r="1.6" fill="currentColor"/><circle cx="17" cy="19" r="1.6" fill="currentColor"/></svg></span>Size and colour pickers</h4><p>Shoppers choose the right variant right on the suggestion, so no wrong size is ever forced on them.</p></li><li class="card"><h4><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h3l2 9h9l2-7H8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="19" r="1.6" fill="currentColor"/><circle cx="17" cy="19" r="1.6" fill="currentColor"/></svg></span>Bundles & quantity breaks</h4><p>Fixed or mix-and-match bundles and buy-more-save-more deals, applied automatically at checkout.</p></li><li class="card"><h4><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h3l2 9h9l2-7H8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="19" r="1.6" fill="currentColor"/><circle cx="17" cy="19" r="1.6" fill="currentColor"/></svg></span>Free gift tiers</h4><p>Up to 3 spend levels. The gift is added, swapped or removed automatically, and stays free with discount codes.</p></li><li class="card"><h4><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h3l2 9h9l2-7H8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="19" r="1.6" fill="currentColor"/><circle cx="17" cy="19" r="1.6" fill="currentColor"/></svg></span>One-tick add-ons</h4><p>Gift wrap, shipping protection or a donation, added with a single checkbox.</p></li><li class="card"><h4><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h3l2 9h9l2-7H8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="19" r="1.6" fill="currentColor"/><circle cx="17" cy="19" r="1.6" fill="currentColor"/></svg></span>Thank-you page offer</h4><p>One more offer after checkout, while shoppers are happiest.</p></li><li class="card"><h4><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h3l2 9h9l2-7H8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="19" r="1.6" fill="currentColor"/><circle cx="17" cy="19" r="1.6" fill="currentColor"/></svg></span>Sticky add to cart</h4><p>A slim bar on phones that appears once the main button scrolls away.</p></li><li class="card"><h4><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h3l2 9h9l2-7H8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="19" r="1.6" fill="currentColor"/><circle cx="17" cy="19" r="1.6" fill="currentColor"/></svg></span>Honest ship-by line</h4><p>“Order within 2h to ship today”, from your real cutoff time. No fake countdowns.</p></li><li class="card"><h4><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h3l2 9h9l2-7H8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="19" r="1.6" fill="currentColor"/><circle cx="17" cy="19" r="1.6" fill="currentColor"/></svg></span>Smart rules</h4><p>Show offers by cart total, device, country or traffic source.</p></li><li class="card"><h4><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h3l2 9h9l2-7H8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="19" r="1.6" fill="currentColor"/><circle cx="17" cy="19" r="1.6" fill="currentColor"/></svg></span>Discount code box</h4><p>Shoppers apply codes in the cart and see what they saved. Codes don't stack with bundle deals unless you allow it.</p></li></ul>
+  </div>
+<div class="gal" id="g2">
+    <div class="galhd"><h3>Your brand</h3></div>
+    <ul class="track" aria-label="Your brand features"><li class="card"><h4><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.5 0 2-1 2-2s-1-1.5-1-2.5 1-1.5 2-1.5h2a4 4 0 0 0 4-4c0-4.4-4-8-9-8z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="7.5" cy="11" r="1.4" fill="currentColor"/><circle cx="11" cy="7.5" r="1.4" fill="currentColor"/><circle cx="15.5" cy="8.5" r="1.4" fill="currentColor"/></svg></span>Match my theme</h4><p>One click copies your theme's colours, buttons and corners. Fine-tune with a live preview.</p></li><li class="card"><h4><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.5 0 2-1 2-2s-1-1.5-1-2.5 1-1.5 2-1.5h2a4 4 0 0 0 4-4c0-4.4-4-8-9-8z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="7.5" cy="11" r="1.4" fill="currentColor"/><circle cx="11" cy="7.5" r="1.4" fill="currentColor"/><circle cx="15.5" cy="8.5" r="1.4" fill="currentColor"/></svg></span>Your fonts and layouts</h4><p>Theme, sans or serif font; cards, list or carousel; open from the left or right.</p></li><li class="card"><h4><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.5 0 2-1 2-2s-1-1.5-1-2.5 1-1.5 2-1.5h2a4 4 0 0 0 4-4c0-4.4-4-8-9-8z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="7.5" cy="11" r="1.4" fill="currentColor"/><circle cx="11" cy="7.5" r="1.4" fill="currentColor"/><circle cx="15.5" cy="8.5" r="1.4" fill="currentColor"/></svg></span>Every word editable</h4><p>Change any text, and translate it for each store language. 7 shopper languages built in.</p></li><li class="card"><h4><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.5 0 2-1 2-2s-1-1.5-1-2.5 1-1.5 2-1.5h2a4 4 0 0 0 4-4c0-4.4-4-8-9-8z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="7.5" cy="11" r="1.4" fill="currentColor"/><circle cx="11" cy="7.5" r="1.4" fill="currentColor"/><circle cx="15.5" cy="8.5" r="1.4" fill="currentColor"/></svg></span>Accessible</h4><p>Keyboard and screen-reader friendly, with large touch targets and reduced motion.</p></li><li class="card"><h4><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.5 0 2-1 2-2s-1-1.5-1-2.5 1-1.5 2-1.5h2a4 4 0 0 0 4-4c0-4.4-4-8-9-8z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="7.5" cy="11" r="1.4" fill="currentColor"/><circle cx="11" cy="7.5" r="1.4" fill="currentColor"/><circle cx="15.5" cy="8.5" r="1.4" fill="currentColor"/></svg></span>Admin in 4 languages</h4><p>Use MorePerCart in English, Spanish, French or German.</p></li><li class="card"><h4><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.5 0 2-1 2-2s-1-1.5-1-2.5 1-1.5 2-1.5h2a4 4 0 0 0 4-4c0-4.4-4-8-9-8z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="7.5" cy="11" r="1.4" fill="currentColor"/><circle cx="11" cy="7.5" r="1.4" fill="currentColor"/><circle cx="15.5" cy="8.5" r="1.4" fill="currentColor"/></svg></span>Custom CSS</h4><p>Fine control for designers who want it, on the Pro plan.</p></li></ul>
+  </div>
+<div class="gal" id="g3">
+    <div class="galhd"><h3>Peace of mind</h3></div>
+    <ul class="track" aria-label="Peace of mind features"><li class="card"><h4><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.5 12l2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>Try it in preview</h4><p>Only you see MorePerCart until you switch it on for shoppers.</p></li><li class="card"><h4><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.5 12l2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>Undo for your store</h4><p>Restore any of your last 15 saved settings with one click.</p></li><li class="card"><h4><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.5 12l2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>Store health alerts</h4><p>We tell you if the drawer is switched off or offers stop showing, before you lose sales. Missing settings are fixed automatically.</p></li><li class="card"><h4><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.5 12l2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>Safety net</h4><p>If anything ever goes wrong, your theme's own cart takes over, so no sale is lost.</p></li><li class="card"><h4><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.5 12l2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>Clean uninstall</h4><p>Built only with Shopify theme app extensions. Nothing is left in your theme.</p></li><li class="card"><h4><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.5 12l2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>Plays well with other apps</h4><p>Tested alongside chat bubbles, cookie banners and sticky bars, and warns you if another cart app is on.</p></li></ul>
+  </div>
+<div class="gal" id="g4">
+    <div class="galhd"><h3>Proof it pays</h3></div>
+    <ul class="track" aria-label="Proof it pays features"><li class="card"><h4><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>Pays-for-itself view</h4><p>Revenue from your offers in the last 30 days, next to what your plan costs.</p></li><li class="card"><h4><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>Revenue dashboard</h4><p>Orders with offers, and average order value with and without them.</p></li><li class="card"><h4><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>Per-offer results</h4><p>Views, adds, add rate and revenue for every offer.</p></li><li class="card"><h4><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>A/B testing</h4><p>Hold out a share of carts, or test two versions, to measure the real lift.</p></li><li class="card"><h4><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>CSV export</h4><p>Download every offer's results for your own reports.</p></li><li class="card"><h4><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>Klaviyo events</h4><p>Send “added to cart” events from the drawer to Klaviyo.</p></li></ul>
+  </div>
+</div></section>
+
+<style>
+.who .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
 .who h2{font-size:clamp(32px,4.2vw,48px)}
-.who p{font-size:19px;color:var(--soft);margin-top:14px}
+.who .lead{font-size:19px;color:var(--soft);margin-top:16px}
 .who ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
-.who li{background:var(--alt);border-radius:16px;padding:16px 18px;font-weight:500}
+.who li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;align-items:start;background:#f5f5f7;border-radius:18px;padding:18px 20px;font-weight:600}
+.who li i{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:#f0f7ff;color:#0071e3;font-style:normal;font-weight:700}
 .who li span{display:block;font-weight:400;color:var(--soft);font-size:15px;margin-top:2px}
-@media(max-width:760px){.who .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:820px){.who .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band who" id="who"><div class="wrap">
-  <div><h2>Made for growing Shopify brands.</h2><p>For stores that have outgrown a free cart drawer, but find the big upsell suites costly, heavy and hard to set up.</p></div>
-  <ul>
-    <li>Raise order value without discounting everything<span>Gap-closers, bundles and gift tiers do the nudging.</span></li>
-    <li>No developer needed<span>Install, match your theme in one click, and go.</span></li>
-    <li>Know it's working<span>See the revenue it adds, and test the lift yourself.</span></li>
+  <div class="rv"><span class="label">Who it's for</span><h2>Made for growing Shopify brands.</h2><p class="lead">For stores that have outgrown a free cart drawer, but find the big upsell suites costly, heavy and hard to set up.</p></div>
+  <ul class="rv">
+    <li><i>1</i><div>Raise order value without discounting everything<span>Gap-closers, bundles and gift tiers do the nudging.</span></div></li>
+    <li><i>2</i><div>No developer needed<span>Install, match your theme in one click, and go.</span></div></li>
+    <li><i>3</i><div>Know it's working<span>See the revenue it adds, and test the lift yourself.</span></div></li>
   </ul>
 </div></section>
 
+<style>
+.why{background:var(--mist)}
+.cmp{max-width:960px;margin:0 auto;background:#fff;border-radius:24px;overflow:hidden;box-shadow:0 2px 12px rgba(0,0,0,.06)}
+.cmp .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);border-top:1px solid var(--line)}
+.cmp .row>div{padding:18px 24px}
+.cmp .row.hd{border-top:0;font-weight:600;font-size:14px}
+.cmp .row.hd div:first-child{color:var(--faint)}.cmp .row.hd div:last-child{background:var(--ink);color:#fff}
+.cmp .row div:first-child{color:var(--soft)}
+.cmp .row div:last-child{background:#fbfdff;font-weight:500}
+.cmp .row:not(.hd) div:first-child::before{content:"✕ ";color:#c3ccd6;font-weight:700}
+.cmp .row:not(.hd) div:last-child::before{content:"✓ ";color:var(--orange);font-weight:700}
+@media(max-width:640px){.cmp .row{grid-template-columns:minmax(0,1fr)}.cmp .row>div{padding:12px 18px}.cmp .row:not(.hd) div:first-child{padding-bottom:0}.cmp .row.hd{display:none}}
+</style>
 <section class="band why" id="why"><div class="wrap">
-  <h2>Built around what merchants told us.</h2>
-  <p class="lede">We read hundreds of reviews of cart and upsell apps. Here's what store owners hate, and what we do instead.</p>
-  <div class="wlist"><div class="wr"><p class="q">Apps that slow the store down</p><p class="a">About 7 KB of script, loaded after your page, and no layout shift.</p></div><div class="wr"><p class="q">A cart that breaks “Add to cart”</p><p class="a">Tested against common themes, chat bubbles and cookie banners. If anything fails, your theme's cart takes over, and we tell you.</p></div><div class="wr"><p class="q">Scary installs</p><p class="a">Try it in preview first, where only you see it, and undo any settings change.</p></div><div class="wr"><p class="q">Leftover code after uninstalling</p><p class="a">Built only with Shopify theme app extensions, so nothing is left in your theme.</p></div><div class="wr"><p class="q">Suggestions that make no sense</p><p class="a">Learned from your own orders, same product type first, sold-out items skipped, and anything excluded by tag.</p></div><div class="wr"><p class="q">The wrong size forced on bundles</p><p class="a">Size and colour pickers on every suggestion, and titles shown on two lines, never cut off.</p></div><div class="wr"><p class="q">Free gifts customers can abuse</p><p class="a">One gift per order, never counted toward its own threshold, and still free when a discount code is used.</p></div><div class="wr"><p class="q">Plans that take a share of sales</p><p class="a">Flat monthly plans billed by Shopify. Never a percentage of your sales.</p></div><div class="wr"><p class="q">Slow support, bugs left for weeks</p><p class="a">Real people answer: email reply within 1 business day, an in-app help button and free setup calls.</p></div></div>
+  <div class="head rv"><span class="label">Why MorePerCart</span><h2>Built around what merchants told us.</h2><p>We read hundreds of reviews of cart and upsell apps. Here's what store owners hate, and what we do instead.</p></div>
+  <div class="cmp rv"><div class="row hd"><div>The usual problem</div><div>What MorePerCart does</div></div><div class="row"><div>Apps that slow the store down</div><div>Feather-light, so your store still flies. It loads after your page, and nothing jumps around.</div></div><div class="row"><div>A cart that breaks “Add to cart”</div><div>If anything fails, your theme's cart takes over, and we tell you.</div></div><div class="row"><div>Scary installs</div><div>Try it in preview first, where only you see it, and undo any settings change.</div></div><div class="row"><div>Leftover code after uninstalling</div><div>Built only with Shopify theme app extensions, so nothing is left in your theme.</div></div><div class="row"><div>Suggestions that make no sense</div><div>Learned from your own orders, same product type first, sold-out items skipped, anything excluded by tag.</div></div><div class="row"><div>The wrong size forced on bundles</div><div>Size and colour pickers on every suggestion, and titles on two lines, never cut off.</div></div><div class="row"><div>Free gifts customers can abuse</div><div>One gift per order, never counted toward its own threshold, and still free with a discount code.</div></div><div class="row"><div>Plans that take a share of sales</div><div>Flat monthly plans billed by Shopify. Never a percentage of your sales.</div></div><div class="row"><div>Slow support, bugs left for weeks</div><div>Real people answer within 1 business day, with an in-app help button and free setup calls.</div></div></div>
 </div></section>
 
 <style>
-.privacy{text-align:center}.privacy .wrap{max-width:760px}
-.privacy h2{font-size:clamp(32px,4.5vw,48px)}
-.privacy p{font-size:19px;color:var(--soft);margin:14px auto 0;max-width:34em}
-.checks{display:flex;justify-content:center;gap:12px 32px;flex-wrap:wrap;font-size:17px}.checks span::before{content:"✓ ";color:var(--orange);font-weight:700}
-.privacy .checks{margin-top:22px}
+.privacy .card{max-width:960px;margin:0 auto;display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:center;background:#f5f5f7;border-radius:28px;padding:clamp(28px,4vw,48px)}
+.shield{width:72px;height:72px;border-radius:20px;background:var(--ink);display:grid;place-items:center}
+.privacy h2{font-size:clamp(28px,3.4vw,38px)}
+.privacy p{color:var(--soft);margin-top:12px}
+.checks{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:16px;font-size:15px;font-weight:500}
+.checks span::before{content:"✓ ";color:var(--orange);font-weight:700}
+@media(max-width:640px){.privacy .card{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band privacy" id="privacy"><div class="wrap">
-  <h2>Your customers’ privacy comes first.</h2>
-  <p>MorePerCart never collects shoppers’ names, emails, addresses or payment details. We keep only what’s needed to run your offers and show your results, like which products were in an order. We never sell or share your data or use it for advertising. Uninstall anytime and your data is deleted.</p>
-  <div class="checks"><span>No shopper personal data</span><span>Never sold or shared</span><span>Deleted when you uninstall</span></div>
-</div></section>
-
-<style>
-.how{text-align:center}
-.how h2{font-size:clamp(36px,5vw,56px)}
-.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:48px;text-align:left}
-.steps b{display:block;font:600 56px Outfit,Inter,sans-serif;letter-spacing:-.04em;color:var(--sky);line-height:1;margin-bottom:12px}
-.steps h3{font-size:21px;margin-bottom:6px}.steps p{color:var(--soft)}
-@media(max-width:700px){.steps{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band how" id="how"><div class="wrap">
-  <h2>Live in three steps.</h2>
-  <div class="steps">
-    <div><b>1</b><h3>Install from Shopify</h3><p>Add MorePerCart from the App Store. No code, no theme edits.</p></div>
-    <div><b>2</b><h3>Choose your offers</h3><p>Turn on the drawer, goals, bundles and gifts. Try everything in preview, where only you see it.</p></div>
-    <div><b>3</b><h3>Watch carts grow</h3><p>Switch it on for shoppers, then watch the revenue it adds. Undo any change.</p></div>
+  <div class="card rv">
+    <div class="shield" aria-hidden="true"><svg width="34" height="34" viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.5 12l2.5 2.5 4.5-5" fill="none" stroke="#0071e3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    <div><h2>Your customers’ privacy comes first.</h2>
+    <p>MorePerCart never collects shoppers’ names, emails, addresses or payment details. We keep only what’s needed to run your offers and show your results, like which products were in an order. We never sell or share your data or use it for advertising. Uninstall anytime and your data is deleted.</p>
+    <div class="checks"><span>No shopper personal data</span><span>Never sold or shared</span><span>Deleted when you uninstall</span></div></div>
   </div>
 </div></section>
 
 <style>
-.pricing{background:#fff;text-align:center}
-.pricing h2{font-size:clamp(34px,4.6vw,52px)}
-.pricing .lede{font-size:19px;color:var(--soft);max-width:30em;margin:12px auto 0}
-.tiers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:40px;text-align:left}
-.tier{border:1px solid var(--line);border-radius:20px;padding:24px;background:#fff}
-.tier.hot{border:2px solid var(--orange);box-shadow:0 24px 50px -30px rgba(255,107,26,.6)}
-.tier h3{font-size:20px}
-.amt{font:600 44px Outfit,Inter,sans-serif;letter-spacing:-.03em;margin-top:10px}.amt span{font-size:16px;color:var(--soft);font-weight:500}
-.tag{color:var(--soft);font-size:14px;margin-bottom:14px}
-.tier ul{list-style:none;padding:0;margin:0;font-size:15px}.tier li{padding:6px 0;border-top:1px solid var(--line)}
-.tier li::before{content:"✓ ";color:var(--orange);font-weight:700}
-.checks{display:flex;justify-content:center;gap:12px 32px;flex-wrap:wrap;margin-top:28px;font-size:17px}.checks span::before{content:"✓ ";color:var(--orange);font-weight:700}
-.pnote{margin-top:22px;font-size:14px;color:var(--soft)}
-@media(max-width:960px){.tiers{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:520px){.tiers{grid-template-columns:minmax(0,1fr)}}
+.pricing .card{max-width:960px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center;background:#fff;color:var(--ink);border-radius:28px;padding:clamp(28px,4vw,48px);box-shadow:inset 0 0 0 1px #e8e8ed}
+.pricing h2{font-size:clamp(28px,3.4vw,40px)}
+.pricing p{color:var(--soft);margin-top:10px}
+.pricing{background:#f5f5f7}.pricing .checks{color:var(--ink)}
+@media(max-width:700px){.pricing .card{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band pricing" id="pricing"><div class="wrap">
-  <h2>Simple, flat pricing.<br>Announced at launch.</h2>
-  <p class="lede">Flat monthly plans billed through Shopify. Never a cut of your sales.</p>
-  <div class="checks"><span>Cancel any time</span><span>No setup fees</span><span>Real human support</span></div>
+  <div class="card rv">
+    <div><h2>Simple, flat pricing. Announced at launch.</h2><p>Flat monthly plans billed through Shopify. Never a cut of your sales.</p>
+    <div class="checks"><span>Cancel any time</span><span>No setup fees</span><span>Real human support</span></div></div>
+    <a class="btn" href="#waitlist">Get notified</a>
+  </div>
 </div></section>
 
 <style>
-.faq .wrap{max-width:800px}
-.faq h2{text-align:center;margin-bottom:28px}
-.faq details{border-top:1px solid var(--line);padding:4px 0}
-.faq details:last-child{border-bottom:1px solid var(--line)}
-.faq summary{cursor:pointer;list-style:none;font:600 19px Outfit,Inter,sans-serif;padding:16px 36px 16px 0;position:relative}
+.faq .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:clamp(28px,5vw,72px);align-items:start}
+.faq h2{font-size:clamp(32px,4vw,46px)}
+.faq .side p{color:var(--soft);margin-top:14px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:first-child{border-top:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;font:600 18px Inter,sans-serif;padding:20px 40px 20px 0;position:relative}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";position:absolute;right:4px;top:12px;font-size:26px;color:var(--orange);font-weight:400}
-.faq details[open] summary::after{content:"–"}
-.faq details p{color:var(--soft);padding:0 0 18px}
+.faq summary::after{content:"";position:absolute;right:8px;top:26px;width:10px;height:10px;border-right:2px solid var(--ink);border-bottom:2px solid var(--ink);transform:rotate(45deg);transition:transform .25s}
+.faq details[open] summary::after{transform:rotate(-135deg);top:30px}
+.faq details p{color:var(--soft);padding:0 0 20px}
+@media(max-width:820px){.faq .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band faq" id="faq"><div class="wrap">
-  <h2>Questions, answered.</h2>
-  <details><summary>Will it slow down my store?</summary><p>No. The storefront script is about 7 KB and loads after your page, and the drawer opens as an overlay, so nothing on your page jumps around.</p></details><details><summary>Will it work with my theme?</summary><p>MorePerCart uses Shopify theme app extensions and works with fetch- and XHR-based themes. “Match my theme” copies your colours and buttons in one click. If anything ever fails, your theme's own cart takes over.</p></details><details><summary>Can I try it without my customers seeing it?</summary><p>Yes. Preview mode shows MorePerCart only to you, so you can set everything up and test it on your live store first.</p></details><details><summary>What if I change a setting and don't like it?</summary><p>Settings history keeps your last 15 saves. Restore any of them with one click.</p></details><details><summary>Does it work with discount codes?</summary><p>Yes. Shoppers can enter codes in the cart, free gifts stay free when a code is used, and codes don't stack with bundle deals unless you switch that on.</p></details><details><summary>How do I know it's making me money?</summary><p>Your dashboard shows the revenue your offers add, average order value with and without them, an A/B test, and how many times over the app has paid for itself.</p></details><details><summary>What happens if I uninstall?</summary><p>Nothing is left in your theme, because everything runs through theme app extensions. Your MorePerCart data is deleted when Shopify sends its deletion request after you uninstall.</p></details><details><summary>Does it collect my customers' personal data?</summary><p>No. MorePerCart never collects shoppers' names, emails, addresses or payment details. See our Privacy Policy.</p></details><details><summary>Does it work in other languages and currencies?</summary><p>Yes. Shopper messages are built in for 7 languages, every word can be edited and translated, and amounts follow the shopper's currency.</p></details><details><summary>How do I get help?</summary><p>Email help@morepercart.com for a reply within 1 business day, use the help button inside the app, or ask for a free 20-minute setup call.</p></details>
+  <div class="side rv"><span class="label">FAQ</span><h2>Questions, answered.</h2><p>Something else? Email <a href="mailto:help@morepercart.com">help@morepercart.com</a>. A real person replies within 1 business day.</p></div>
+  <div class="rv"><details><summary>Will it slow down my store?</summary><p>No. The storefront script is feather-light and loads after your page, and the drawer opens as an overlay, so nothing on your page jumps around.</p></details><details><summary>Will it work with my theme?</summary><p>MorePerCart uses Shopify theme app extensions and works with fetch- and XHR-based themes. “Match my theme” copies your colours and buttons in one click. If anything ever fails, your theme's own cart takes over.</p></details><details><summary>Can I try it without my customers seeing it?</summary><p>Yes. Preview mode shows MorePerCart only to you, so you can set everything up and test it on your live store first.</p></details><details><summary>What if I change a setting and don't like it?</summary><p>Settings history keeps your last 15 saves. Restore any of them with one click.</p></details><details><summary>Does it work with discount codes?</summary><p>Yes. Shoppers can enter codes in the cart, free gifts stay free when a code is used, and codes don't stack with bundle deals unless you switch that on.</p></details><details><summary>How do I know it's making me money?</summary><p>Your dashboard shows the revenue your offers add, average order value with and without them, an A/B test, and how many times over the app has paid for itself.</p></details><details><summary>What happens if I uninstall?</summary><p>Nothing is left in your theme, because everything runs through theme app extensions. Your MorePerCart data is deleted when Shopify sends its deletion request after you uninstall.</p></details><details><summary>Does it collect my customers' personal data?</summary><p>No. MorePerCart never collects shoppers' names, emails, addresses or payment details. See our <a href="privacy.html">Privacy Policy</a>.</p></details><details><summary>Does it work in other languages and currencies?</summary><p>Yes. Shopper messages are built in for 7 languages, every word can be edited and translated, and amounts follow the shopper's currency.</p></details><details><summary>How do I get help?</summary><p>Email help@morepercart.com for a reply within 1 business day, use the help button inside the app, or ask for a free 20-minute setup call.</p></details></div>
 </div></section>
 
 <style>
-.wl{text-align:center;background:var(--navy);color:#fff;background-image:radial-gradient(50% 80% at 50% 100%,rgba(255,107,26,.25),transparent)}
-.wl h2{font-size:clamp(36px,5vw,56px)}
-.wl p{font-size:21px;color:#a9bccf;margin-top:12px}
-.wl form{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:28px auto 0;max-width:520px}
-.wl input{flex:1 1 260px;min-height:48px;border-radius:980px;border:0;padding:0 16px;font:inherit;font-size:17px}
-.wl .msg{margin-top:14px;color:#a9bccf;font-size:14px}
+.wl{background:#fff;color:var(--ink);text-align:center}
+.wl h2{font-size:clamp(36px,5vw,60px)}
+.wl p{font-size:19px;color:var(--soft);margin-top:14px}
+.wl form{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:32px auto 0;max-width:540px;background:#f5f5f7;padding:8px;border-radius:999px}
+.wl input{flex:1 1 240px;min-height:48px;border-radius:999px;border:0;padding:0 20px;font:inherit;font-size:16px;background:#fff;color:var(--ink)}
+.wl .msg{margin-top:16px;color:var(--soft);font-size:14px}
+@media(max-width:520px){.wl form{border-radius:24px}.wl .btn{width:100%}}
 </style>
-<section class="band wl" id="waitlist"><div class="wrap">
+<section class="band wl" id="waitlist"><div class="wrap rv">
   <h2>Be first in line.</h2>
-  <p>We'll email you the day MorePerCart launches.</p>
+  <p>We'll email you the day MorePerCart launches on the Shopify App Store.</p>
   <form id="wlf"><label for="em" style="position:absolute;left:-9999px">Email</label><input id="em" type="email" required placeholder="you@yourstore.com" autocomplete="email"><button class="btn" type="submit">Join the waitlist</button></form>
-  <div class="msg" id="wlm">Or email us directly: help@morepercart.com</div>
+  <div class="msg" id="wlm">No spam. Or email us directly: help@morepercart.com</div>
 </div></section>
+</main>
 
 <footer><div class="wrap">
-  <div>Copyright © 2026 MorePerCart. All rights reserved.<small>A Shopify app for higher order value.</small></div>
-  <nav aria-label="Footer"><a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="mailto:help@morepercart.com">help@morepercart.com</a></nav>
+  <div class="cols">
+    <div><a class="logo" href="/" aria-label="MorePerCart home"><svg width="24" height="24" viewBox="0 0 32 32" aria-hidden="true"><path d="M3 6h4l3.2 14.2a2 2 0 0 0 2 1.6h11.6a2 2 0 0 0 2-1.5L28 11H9" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="13" cy="27" r="2.2" fill="currentColor"/><circle cx="23" cy="27" r="2.2" fill="currentColor"/><path d="M18.5 4.5v8M14.5 8.5h8" stroke="#ff7a1a" stroke-width="2.8" stroke-linecap="round"/></svg><span>More<b>Per</b>Cart</span></a><p>A fast, theme-matched cart drawer with upsells, bundles and free gifts for Shopify. Coming soon to the Shopify App Store.</p></div>
+    <div><h4>Product</h4><ul><li><a href="/#how">How it works</a></li><li><a href="/#features">Features</a></li><li><a href="/#why">Why MorePerCart</a></li><li><a href="/#waitlist">Join the waitlist</a></li></ul></div>
+    <div><h4>Help</h4><ul><li><a href="support.html">Support</a></li><li><a href="/#faq">FAQ</a></li><li><a href="mailto:help@morepercart.com">help@morepercart.com</a></li></ul></div>
+    <div><h4>Legal</h4><ul><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Service</a></li></ul></div>
+  </div>
+  <div class="legal"><span>Copyright © 2026 MorePerCart. All rights reserved.</span><span>Shopify is a trademark of Shopify Inc. MorePerCart is not affiliated with Shopify.</span></div>
 </div></footer>
 
 <script>
@@ -343,7 +365,7 @@
       await fetch(URL,{method:'POST',mode:'no-cors',body:new URLSearchParams({'entry.2084650408':v})});
       f.style.display='none';
       m.textContent="You're on the list! We'll email "+v+" the day MorePerCart launches.";
-      m.style.cssText='margin-top:20px;color:#fff;font-size:19px;font-weight:500';
+      m.style.cssText='margin-top:22px;color:#1d1d1f;font-size:20px;font-weight:600';f.style.display='none';
     }catch(err){
       b.disabled=false;b.textContent='Join the waitlist';
       m.textContent='Something went wrong. Please try again, or email help@morepercart.com.';
@@ -351,5 +373,15 @@
   });
 }
 </script>
+<script>
+{
+  const hd=document.querySelector('header.top');let last=window.scrollY;
+  window.addEventListener('scroll',()=>{const y=window.scrollY;if(y>last&&y>160)hd.classList.add('hide');else if(y<last)hd.classList.remove('hide');last=y;},{passive:true});
+  const els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{rootMargin:'0px 0px -8% 0px'});els.forEach(el=>io.observe(el));}
+  else els.forEach(el=>el.classList.add('in'));
+}
+</script>
 </body>
+
 </html>
