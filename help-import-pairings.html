@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moving from another cart app: import your pairings | MorePerCart</title>
+<meta name="description" content="Bring your product pairings from another Shopify cart or upsell app into MorePerCart with a CSV file.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="canonical" href="https://morepercart.com/help-import-pairings.html">
+<link rel="stylesheet" href="styles.css">
+<style>
+.doc ol.list,.doc ul.list{padding-left:1.3em}.doc .list li{margin:0 0 10px;line-height:1.55}
+.doc pre.code{background:#f5f5f7;border-radius:12px;padding:14px 16px;white-space:pre-wrap;word-break:break-word;font-size:14px;line-height:1.5}
+.doc code{background:#f5f5f7;border-radius:6px;padding:1px 6px}
+.crumb{font-size:14px;margin:0 0 8px}.crumb a{color:inherit}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="/" aria-label="MorePerCart home"><svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><path d="M3 6h4l3.2 14.2a2 2 0 0 0 2 1.6h11.6a2 2 0 0 0 2-1.5L28 11H9" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="13" cy="27" r="2.2" fill="currentColor"/><circle cx="23" cy="27" r="2.2" fill="currentColor"/><path d="M18.5 4.5v8M14.5 8.5h8" stroke="#ff7a1a" stroke-width="2.8" stroke-linecap="round"/></svg><span>More<b>Per</b>Cart</span></a>
+  <nav class="main" id="mainNav" aria-label="Main"><a href="/#how">How it works</a><a href="/#features">Features</a><a href="/#faq">FAQ</a><a href="support.html">Support</a><a class="btn sm" href="/#waitlist">Join the waitlist</a></nav>
+</div></header>
+<main class="band"><div class="doc">
+<p class="crumb"><a href="help.html">Help center</a></p>
+<h1>Moving from another cart app: import your pairings</h1>
+<p>If your current cart or upsell app can export its product pairings, or you keep them in a spreadsheet, you can import them in one step.</p>
+<h2>1. Make the CSV file</h2>
+<p>One row per product, two columns:</p>
+<ul class="list">
+<li><b>Column 1</b>: the product in the cart.</li>
+<li><b>Column 2</b>: the products to suggest, separated by <code>;</code> if there are several (up to 10).</li>
+</ul>
+<p>Write products as their handle (the end of the product link), the full product link, or the product ID. A header row is fine.</p>
+<pre class="code">Product in cart,Suggest
+house-blend,pour-over-dripper;paper-filters
+https://your-store.com/products/stoneware-mug,house-blend</pre>
+<p>Download the same example from the Offers page with <b>Download an example file</b>.</p>
+<h2>2. Import it</h2>
+<p>Offers → <b>Bring pairings from another app</b> → choose the file → <b>Import pairings</b>. Each product becomes a <b>paused</b> “Pairs well with” offer, so nothing changes on your store until you check them and switch them on.</p>
+<p>Rows that couldn't be used are listed with the reason, for example a product that isn't in your store or isn't active.</p>
+<h2>3. Switch off the old app</h2>
+<p>Turn off the other app's cart or upsell embed in your theme editor (App embeds), so two drawers don't open. MorePerCart's Home page warns you if it sees another cart app switched on.</p>
+</div></main>
+<footer><div class="wrap">
+  <div class="cols">
+    <div><a class="logo" href="/" aria-label="MorePerCart home"><svg width="24" height="24" viewBox="0 0 32 32" aria-hidden="true"><path d="M3 6h4l3.2 14.2a2 2 0 0 0 2 1.6h11.6a2 2 0 0 0 2-1.5L28 11H9" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="13" cy="27" r="2.2" fill="currentColor"/><circle cx="23" cy="27" r="2.2" fill="currentColor"/><path d="M18.5 4.5v8M14.5 8.5h8" stroke="#ff7a1a" stroke-width="2.8" stroke-linecap="round"/></svg><span>More<b>Per</b>Cart</span></a><p>A fast, theme-matched cart drawer with upsells, bundles and free gifts for Shopify. Coming soon to the Shopify App Store.</p></div>
+    <div><h4>Product</h4><ul><li><a href="/#how">How it works</a></li><li><a href="/#features">Features</a></li><li><a href="/#why">Why MorePerCart</a></li><li><a href="/#waitlist">Join the waitlist</a></li></ul></div>
+    <div><h4>Help</h4><ul><li><a href="help.html">Help center</a></li><li><a href="compare.html">Choosing a cart app</a></li><li><a href="support.html">Support</a></li><li><a href="/#faq">FAQ</a></li><li><a href="mailto:help@morepercart.com">help@morepercart.com</a></li></ul></div>
+    <div><h4>Legal</h4><ul><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Service</a></li></ul></div>
+  </div>
+  <div class="legal"><span>Copyright © 2026 MorePerCart. All rights reserved.</span><span>Shopify is a trademark of Shopify Inc. MorePerCart is not affiliated with Shopify.</span></div>
+</div></footer>
+<script>
+{
+  const hd=document.querySelector('header.top');let last=window.scrollY;
+  window.addEventListener('scroll',()=>{const y=window.scrollY;if(y>last&&y>160)hd.classList.add('hide');else if(y<last)hd.classList.remove('hide');last=y;},{passive:true});
+}
+</script>
+</body>
+</html>
