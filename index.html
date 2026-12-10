@@ -159,7 +159,13 @@
 @media(max-width:1000px){.track{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:720px){.track{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:440px){.track{grid-template-columns:minmax(0,1fr)}}
+.shots{list-style:none;margin:28px 0 0;padding:0 0 12px;display:grid;grid-auto-flow:column;grid-auto-columns:min(86%,760px);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.shots li{scroll-snap-align:start}.shots img{display:block;width:100%;height:auto;border-radius:18px;box-shadow:0 1px 6px rgba(0,0,0,.06)}
 </style>
+<section class="band" id="screens"><div class="wrap">
+  <div class="head rv"><span class="label">See it in action</span><h2>The real cart, on a demo store.</h2><p>Screens from MorePerCart running on a sample coffee shop. Swipe to see more.</p></div>
+  <ul class="shots" aria-label="MorePerCart screens"><li><img src="img/1-cart-drawer.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Cart drawer showing suggested products and a free shipping bar"></li><li><img src="img/2-free-gifts.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Cart drawer with a free gift added and a choice of gifts"></li><li><img src="img/3-product-page.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Product page block suggesting products that go together"></li><li><img src="img/4-rewards-bar.webp" width="1200" height="675" loading="lazy" decoding="async" alt="One progress bar showing free shipping, gift and discount goals"></li><li><img src="img/5-add-ons-and-codes.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Cart drawer with a one-tap add-on and a discount code box"></li><li><img src="img/6-mobile.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Cart drawer on two phone screens"></li></ul>
+</div></section>
 <section class="band feat" id="features"><div class="wrap">
   <div class="head rv"><span class="label">Features</span><h2>Everything to raise order value.</h2><p>One app for the cart, the product page and the thank-you page, with the tools to prove it works.</p></div>
   <div class="gal" id="g1">
