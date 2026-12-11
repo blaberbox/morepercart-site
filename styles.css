@@ -31,6 +31,7 @@ header.top{position:sticky;top:0;z-index:20;background:rgba(251,251,253,.8);back
 header.top .wrap{display:flex;align-items:center;gap:8px 28px;min-height:52px;padding:0 max(5vw,20px);max-width:1200px}
 .logo{display:flex;align-items:center;gap:7px;color:var(--ink);font:600 18px Inter,sans-serif;letter-spacing:-.02em;text-decoration:none!important}
 .logo b{color:#ff7a1a;font-weight:600}
+.logo .mark{display:block;border-radius:7px;flex:none}
 nav.main{margin-left:auto;display:flex;align-items:center;gap:4px 26px;flex-wrap:wrap}
 nav.main a{color:#1d1d1f;opacity:.8;font-size:13px;font-weight:500;padding:10px 0;text-decoration:none}
 nav.main a:hover{opacity:1}nav.main a.btn{opacity:1;font-size:13px}
