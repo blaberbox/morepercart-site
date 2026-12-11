@@ -31,7 +31,7 @@
 .hero{position:relative;overflow:hidden;background:#f5f5f7;padding:clamp(36px,5vw,64px) max(5vw,20px) clamp(40px,5vw,64px)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(28px,4vw,56px);align-items:center}
 .pill{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--ink);font-size:14px;font-weight:600;padding:7px 14px;border-radius:99px;box-shadow:inset 0 0 0 1px var(--line),var(--shadow)}
-.pill i{width:8px;height:8px;border-radius:50%;background:#FFD15C;box-shadow:0 0 0 2px #fff3c4,0 0 8px 1px rgba(255,200,60,.9);animation:twinkle 2.4s ease-in-out infinite}
+.pill i{width:8px;height:8px;border-radius:50%;background:#ff7a1a;box-shadow:0 0 8px 1px rgba(255,122,26,.7);animation:twinkle 2.4s ease-in-out infinite}
 .hero h1{font-size:clamp(38px,4.8vw,60px);letter-spacing:-.04em;margin:18px 0 0;text-wrap:initial}
 .hero h1 em{font-style:normal;background:linear-gradient(90deg,#0071e3,#42a1ec);-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero .copy{text-align:center}
@@ -45,7 +45,7 @@
 .proof{display:none}
 .proof span::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--sky);margin-right:8px;vertical-align:2px}
 .stage{position:relative;padding:10px}
-.stage::after{content:"";position:absolute;inset:-6% -8%;background:radial-gradient(closest-side,rgba(255,209,92,.42),rgba(255,233,143,.14) 60%,transparent);z-index:0;pointer-events:none;animation:glow 4s ease-in-out infinite alternate}
+.stage::after{content:"";position:absolute;inset:-6% -8%;background:radial-gradient(closest-side,rgba(255,138,40,.32),rgba(255,170,80,.1) 60%,transparent);z-index:0;pointer-events:none;animation:glow 4s ease-in-out infinite alternate}
 @keyframes glow{from{opacity:.65;transform:scale(.97)}to{opacity:1;transform:scale(1.03)}}
 .live{position:absolute;z-index:2;top:-4px;left:50%;transform:translateX(-50%);display:inline-flex;align-items:center;gap:8px;background:#1d1d1f;color:#fff;font-size:13px;font-weight:600;padding:7px 14px;border-radius:99px;box-shadow:0 8px 20px -8px rgba(0,0,0,.5);white-space:nowrap}
 .live i{width:8px;height:8px;border-radius:50%;background:#30d158;box-shadow:0 0 0 0 rgba(48,209,88,.7);animation:pulse 1.8s infinite}
@@ -54,14 +54,14 @@
 @property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
 .ring{position:relative;z-index:1;max-width:460px;margin:0 auto;border-radius:26px}
 .ring::before{content:"";position:absolute;inset:-6px;border-radius:32px;z-index:-1;pointer-events:none;
- background:conic-gradient(from var(--a),transparent 0deg,transparent 200deg,rgba(255,209,92,.55) 260deg,#FFD15C 300deg,#fffdf0 335deg,#FFD15C 350deg,transparent 360deg);
+ background:conic-gradient(from var(--a),transparent 0deg,transparent 200deg,rgba(255,122,26,.5) 260deg,#ff8a2a 300deg,#fff3e6 335deg,#ff8a2a 350deg,transparent 360deg);
  filter:blur(9px);animation:orbit 4s linear infinite}
-.ring .tw{position:absolute;width:22px;height:22px;pointer-events:none;z-index:3;background:radial-gradient(circle,#fffdf3 0 18%,transparent 20%),conic-gradient(from 45deg,transparent 0 20deg,#FFD15C 20deg 70deg,transparent 70deg 110deg,#FFD15C 110deg 160deg,transparent 160deg 200deg,#FFD15C 200deg 250deg,transparent 250deg 290deg,#FFD15C 290deg 340deg,transparent 340deg);
- clip-path:polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%);filter:drop-shadow(0 0 4px rgba(255,200,60,.9));opacity:0;animation:twinkle 3s ease-in-out infinite}
+.ring .tw{position:absolute;width:22px;height:22px;pointer-events:none;z-index:3;background:radial-gradient(circle,#fffdf3 0 18%,transparent 20%),conic-gradient(from 45deg,transparent 0 20deg,#ff8a2a 20deg 70deg,transparent 70deg 110deg,#ff8a2a 110deg 160deg,transparent 160deg 200deg,#ff8a2a 200deg 250deg,transparent 250deg 290deg,#ff8a2a 290deg 340deg,transparent 340deg);
+ clip-path:polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%);filter:drop-shadow(0 0 4px rgba(255,122,26,.9));opacity:0;animation:twinkle 3s ease-in-out infinite}
 .ring .t1{top:-12px;left:14%}.ring .t2{top:26%;right:-12px;animation-delay:.8s}.ring .t3{bottom:-12px;right:22%;animation-delay:1.6s}.ring .t4{bottom:32%;left:-12px;animation-delay:2.3s}
 @keyframes orbit{to{--a:360deg}}
 @keyframes twinkle{0%,100%{opacity:.15;transform:scale(.6) rotate(0)}50%{opacity:1;transform:scale(1.15) rotate(20deg)}}
-.drawer{position:relative;z-index:1;background:linear-gradient(#fff,#fff) padding-box,conic-gradient(from var(--a),#FFE98F 0deg,#FFE98F 240deg,#FFC93C 300deg,#fffdf0 335deg,#FFC93C 350deg,#FFE98F 360deg) border-box;border:3px solid transparent;border-radius:26px;padding:26px 22px 18px;box-shadow:0 0 0 6px rgba(255,209,92,.14),0 40px 90px -30px rgba(140,100,0,.35),inset 0 1px 0 rgba(255,255,255,.9);animation:orbit 4s linear infinite;font-size:15px;max-width:460px;margin:0 auto;text-align:left}
+.drawer{position:relative;z-index:1;background:linear-gradient(#fff,#fff) padding-box,conic-gradient(from var(--a),#ffc49a 0deg,#ffc49a 240deg,#ff7a1a 300deg,#fff3e6 335deg,#ff7a1a 350deg,#ffc49a 360deg) border-box;border:3px solid transparent;border-radius:26px;padding:26px 22px 18px;box-shadow:0 0 0 6px rgba(255,122,26,.10),0 40px 90px -30px rgba(160,70,0,.35),inset 0 1px 0 rgba(255,255,255,.9);animation:orbit 4s linear infinite;font-size:15px;max-width:460px;margin:0 auto;text-align:left}
 .drawer h3{font-size:19px;display:flex;justify-content:space-between;align-items:baseline;margin-bottom:14px}
 .drawer h3 span:last-child{color:var(--soft);font:400 14px Inter,sans-serif}
 .ship{font-size:14px;color:var(--soft);margin-bottom:8px;min-height:22px}.ship b{color:var(--ink)}
@@ -314,7 +314,7 @@
 <script>
 {
   const ICON={
-    tee:'<svg width="34" height="34" viewBox="0 0 34 34"><path d="M9 7l4-3h8l4 3 5 5-4 4-3-2v16H11V14l-3 2-4-4z" fill="#FFD15C"/></svg>',
+    tee:'<svg width="34" height="34" viewBox="0 0 34 34"><path d="M9 7l4-3h8l4 3 5 5-4 4-3-2v16H11V14l-3 2-4-4z" fill="#ff9a52"/></svg>',
     jog:'<svg width="34" height="34" viewBox="0 0 34 34"><path d="M10 5h14l2 24h-7l-2-12-2 12H8z" fill="#6fa8dc"/></svg>',
     hat:'<svg width="30" height="30" viewBox="0 0 30 30"><path d="M5 20c0-7 4.5-12 10-12s10 5 10 12z" fill="#f2b33d"/><rect x="3" y="19" width="24" height="4" rx="2" fill="#d99a22"/></svg>',
     tote:'<svg width="30" height="30" viewBox="0 0 30 30"><path d="M10 11V8a5 5 0 0 1 10 0v3" fill="none" stroke="#7bbf9a" stroke-width="2.4"/><rect x="5" y="11" width="20" height="15" rx="3" fill="#9fd4b5"/></svg>',
