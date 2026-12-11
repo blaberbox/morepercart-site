@@ -132,7 +132,7 @@ page("compare.html", "What to compare in a cart upsell app", "A practical checkl
 <h2>1. How you pay</h2>
 <p>Some apps charge a flat monthly price; others take a share of the revenue they help create, which grows with your store. Work out both at your expected volume. <b>MorePerCart:</b> flat monthly plans billed by Shopify, never a percentage of sales.</p>
 <h2>2. Speed</h2>
-<p>Ask how large the storefront script is and when it loads. Test your store's speed with the app on and off. <b>MorePerCart:</b> about 18&nbsp;KB, loaded after your page; the drawer opens as an overlay so nothing on the page shifts.</p>
+<p>Ask how large the storefront script is and when it loads. Test your store's speed with the app on and off. <b>MorePerCart:</b> about 20&nbsp;KB, loaded after your page; the drawer opens as an overlay so nothing on the page shifts.</p>
 <h2>3. Fit with your theme</h2>
 <p>Look for theme app extensions (nothing left in your theme after uninstalling) and for styling that matches your fonts and colours. <b>MorePerCart:</b> theme app extensions only, with “Match my theme” in one click.</p>
 <h2>4. What happens when something breaks</h2>
