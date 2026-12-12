@@ -62,8 +62,8 @@
 @keyframes orbit{to{--a:360deg}}
 @keyframes twinkle{0%,100%{opacity:.15;transform:scale(.6) rotate(0)}50%{opacity:1;transform:scale(1.15) rotate(20deg)}}
 .drawer{position:relative;z-index:1;background:linear-gradient(#fff,#fff) padding-box,conic-gradient(from var(--a),#ffc49a 0deg,#ffc49a 240deg,#ff7a1a 300deg,#fff3e6 335deg,#ff7a1a 350deg,#ffc49a 360deg) border-box;border:3px solid transparent;border-radius:26px;padding:26px 22px 18px;box-shadow:0 0 0 6px rgba(255,122,26,.10),0 40px 90px -30px rgba(160,70,0,.35),inset 0 1px 0 rgba(255,255,255,.9);animation:orbit 4s linear infinite;font-size:15px;max-width:460px;margin:0 auto;text-align:left}
-.drawer h3{font-size:19px;display:flex;justify-content:space-between;align-items:baseline;margin-bottom:14px}
-.drawer h3 span:last-child{color:var(--soft);font:400 14px Inter,sans-serif}
+.drawer h2{font-size:19px;display:flex;justify-content:space-between;align-items:baseline;margin-bottom:14px}
+.drawer h2 span:last-child{color:var(--soft);font:400 14px Inter,sans-serif}
 .ship{font-size:14px;color:var(--soft);margin-bottom:8px;min-height:22px}.ship b{color:var(--ink)}
 .bar{height:7px;border-radius:99px;background:#e8eef4;overflow:hidden;margin-bottom:6px}
 .bar i{display:block;height:100%;width:44%;background:#0071e3;border-radius:99px;transition:width .6s cubic-bezier(.2,.7,.2,1)}
@@ -111,7 +111,7 @@
   <div class="stage">
     <span class="live"><i></i>Live demo · try it</span>
     <div class="ring"><span class="tw t1"></span><span class="tw t2"></span><span class="tw t3"></span><span class="tw t4"></span><div class="drawer" id="demo" role="region" aria-label="Interactive demo of the MorePerCart cart drawer">
-      <h3><span>Your cart</span><span id="dCount">1 item</span></h3>
+      <h2 id="dCartTitle" tabindex="-1"><span>Your cart</span><span id="dCount">1 item</span></h2>
       <div class="ship" id="dShip" aria-live="polite"></div>
       <div class="bar"><i id="dBar"></i></div>
       <div id="dItems"></div>
@@ -230,7 +230,7 @@
 </style>
 <section class="band why" id="why"><div class="wrap">
   <div class="head rv"><span class="label">Why MorePerCart</span><h2>Built around what merchants told us.</h2><p>We read hundreds of reviews of cart and upsell apps. Here's what store owners hate, and what we do instead.</p></div>
-  <div class="cmp rv"><div class="row hd"><div>The usual problem</div><div>What MorePerCart does</div></div><div class="row"><div>Apps that slow the store down</div><div>Feather-light, so your store still flies. It loads after your page, and nothing jumps around.</div></div><div class="row"><div>A cart that breaks “Add to cart”</div><div>If anything fails, your theme's cart takes over, and we tell you.</div></div><div class="row"><div>Scary installs</div><div>Try it in preview first, where only you see it, and undo any settings change.</div></div><div class="row"><div>Leftover code after uninstalling</div><div>Built only with Shopify theme app extensions, so nothing is left in your theme.</div></div><div class="row"><div>Suggestions that make no sense</div><div>Learned from your own orders, same product type first, sold-out items skipped, anything excluded by tag.</div></div><div class="row"><div>The wrong size forced on bundles</div><div>Size and colour pickers on every suggestion, and titles on two lines, never cut off.</div></div><div class="row"><div>Free gifts customers can abuse</div><div>One gift per order, never counted toward its own threshold, and still free with a discount code.</div></div><div class="row"><div>Plans that take a share of sales</div><div>Flat monthly plans billed by Shopify. Never a percentage of your sales.</div></div><div class="row"><div>Slow support, bugs left for weeks</div><div>Real people answer within 1 business day, with an in-app help button and free setup calls.</div></div></div>
+  <div class="cmp rv"><div class="row hd"><div>The usual problem</div><div>What MorePerCart does</div></div><div class="row"><div>Apps that slow the store down</div><div>Feather-light, so your store still flies. It loads after your page, and nothing jumps around.</div></div><div class="row"><div>A cart that breaks “Add to cart”</div><div>If anything fails, your theme's cart takes over, and we tell you.</div></div><div class="row"><div>Scary installs</div><div>Try it in preview first, where only you see it, and undo any settings change.</div></div><div class="row"><div>Leftover code after uninstalling</div><div>Built only with Shopify theme app extensions, so nothing is left in your theme.</div></div><div class="row"><div>Suggestions that make no sense</div><div>Learned from your own orders, same product type first, sold-out items skipped, anything excluded by tag.</div></div><div class="row"><div>The wrong size forced on bundles</div><div>Size and colour pickers on every suggestion, and titles on two lines, never cut off.</div></div><div class="row"><div>Free gifts customers can abuse</div><div>One gift per order, never counted toward its own threshold, and stays free with compatible discount codes.</div></div><div class="row"><div>Plans that take a share of sales</div><div>Flat monthly plans billed by Shopify. Never a percentage of your sales.</div></div><div class="row"><div>Slow support, bugs left for weeks</div><div>Real people answer within 1 business day, with an in-app help button and free setup calls.</div></div></div>
 </div></section>
 
 <style>
@@ -246,8 +246,8 @@
   <div class="card rv">
     <div class="shield" aria-hidden="true"><svg width="34" height="34" viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.5 12l2.5 2.5 4.5-5" fill="none" stroke="#0071e3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
     <div><h2>Your customers’ privacy comes first.</h2>
-    <p>MorePerCart never collects shoppers’ names, emails, addresses or payment details. We keep only what’s needed to run your offers and show your results, like which products were in an order. We never sell or share your data or use it for advertising. Uninstall anytime and your data is deleted.</p>
-    <div class="checks"><span>No shopper personal data</span><span>Never sold or shared</span><span>Deleted when you uninstall</span></div></div>
+    <p>MorePerCart never collects shoppers’ names, emails, addresses or payment details. We keep only what’s needed to run your offers and show your results, like which products were in an order. We never sell your data or use it for advertising. We share limited information with providers that help us run the app, as described in our <a href="privacy.html">privacy policy</a>. Uninstall anytime and your data is deleted.</p>
+    <div class="checks"><span>No shopper personal data</span><span>Never sold or used for ads</span><span>Deleted when you uninstall</span></div></div>
   </div>
 </div></section>
 
@@ -288,25 +288,26 @@
 .wl{background:#fff;color:var(--ink);text-align:center}
 .wl h2{font-size:clamp(36px,5vw,60px)}
 .wl p{font-size:19px;color:var(--soft);margin-top:14px}
-.wl form{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:32px auto 0;max-width:540px;background:#f5f5f7;padding:8px;border-radius:999px}
-.wl input{flex:1 1 240px;min-height:48px;border-radius:999px;border:0;padding:0 20px;font:inherit;font-size:16px;background:#fff;color:var(--ink)}
+.wl .btn{margin-top:32px}
 .wl .msg{margin-top:16px;color:var(--soft);font-size:14px}
-@media(max-width:520px){.wl form{border-radius:24px}.wl .btn{width:100%}}
+.logo b{color:#a44100}
+footer .legal{color:#626267}
+footer .footer-heading{color:#1d1d1f;font:600 13px Inter,sans-serif;margin:4px 0 10px}
 </style>
 <section class="band wl" id="waitlist"><div class="wrap rv">
   <h2>Be first in line.</h2>
   <p>We'll email you the day MorePerCart launches on the Shopify App Store.</p>
-  <form id="wlf"><label for="em" style="position:absolute;left:-9999px">Email</label><input id="em" type="email" required placeholder="you@yourstore.com" autocomplete="email"><button class="btn" type="submit">Join the waitlist</button></form>
-  <div class="msg" id="wlm">No spam. Or email us directly: help@morepercart.com</div>
+  <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSd0ihhaeSlCiiqdRxm34T7YAM1XI5jyKzQGVKcdU7XZFpXVbQ/viewform">Open the waitlist form</a>
+  <p class="msg">Google Forms handles signup and displays confirmation. You can also email <a href="mailto:help@morepercart.com">help@morepercart.com</a>.</p>
 </div></section>
 </main>
 
 <footer><div class="wrap">
   <div class="cols">
     <div><a class="logo" href="/" aria-label="MorePerCart home"><img class="mark" src="favicon.svg" width="28" height="28" alt=""><span>More<b>Per</b>Cart</span></a><p>A fast, theme-matched cart drawer with upsells, bundles and free gifts for Shopify. Coming soon to the Shopify App Store.</p></div>
-    <div><h4>Product</h4><ul><li><a href="/#how">How it works</a></li><li><a href="/#features">Features</a></li><li><a href="/#why">Why MorePerCart</a></li><li><a href="/#waitlist">Join the waitlist</a></li></ul></div>
-    <div><h4>Help</h4><ul><li><a href="help.html">Help center</a></li><li><a href="compare.html">Choosing a cart app</a></li><li><a href="support.html">Support</a></li><li><a href="/#faq">FAQ</a></li><li><a href="mailto:help@morepercart.com">help@morepercart.com</a></li></ul></div>
-    <div><h4>Legal</h4><ul><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Service</a></li></ul></div>
+    <div><h3 class="footer-heading">Product</h3><ul><li><a href="/#how">How it works</a></li><li><a href="/#features">Features</a></li><li><a href="/#why">Why MorePerCart</a></li><li><a href="/#waitlist">Join the waitlist</a></li></ul></div>
+    <div><h3 class="footer-heading">Help</h3><ul><li><a href="help.html">Help center</a></li><li><a href="compare.html">Choosing a cart app</a></li><li><a href="support.html">Support</a></li><li><a href="/#faq">FAQ</a></li><li><a href="mailto:help@morepercart.com">help@morepercart.com</a></li></ul></div>
+    <div><h3 class="footer-heading">Legal</h3><ul><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Service</a></li></ul></div>
   </div>
   <div class="legal"><span>Copyright © 2026 MorePerCart. All rights reserved.</span><span>Shopify is a trademark of Shopify Inc. MorePerCart is not affiliated with Shopify.</span></div>
 </div></footer>
@@ -365,28 +366,13 @@
     else if(b.dataset.q!==undefined){const l=cart[+b.dataset.q];l.q+=+b.dataset.d;if(l.q<1)cart.splice(+b.dataset.q,1);draw();}
     else if(b.dataset.r!==undefined){cart.splice(+b.dataset.r,1);draw();}
     else if(b.id==='dReset'){reset();}
-  });
-  reset();
-}
-</script>
-<script>
-{
-  const f=document.getElementById('wlf'),m=document.getElementById('wlm'),b=f.querySelector('button');
-  const URL='https://docs.google.com/forms/d/e/1FAIpQLSd0ihhaeSlCiiqdRxm34T7YAM1XI5jyKzQGVKcdU7XZFpXVbQ/formResponse';
-  f.addEventListener('submit',async e=>{
-    e.preventDefault();
-    const v=document.getElementById('em').value.trim();
-    b.disabled=true;b.textContent='Joining…';
-    try{
-      await fetch(URL,{method:'POST',mode:'no-cors',body:new URLSearchParams({'entry.2084650408':v})});
-      f.style.display='none';
-      m.textContent="You're on the list! We'll email "+v+" the day MorePerCart launches.";
-      m.style.cssText='margin-top:22px;color:#1d1d1f;font-size:20px;font-weight:600';f.style.display='none';
-    }catch(err){
-      b.disabled=false;b.textContent='Join the waitlist';
-      m.textContent='Something went wrong. Please try again, or email help@morepercart.com.';
+    if(e.detail===0 && !b.isConnected){
+      const quantity=b.dataset.q;
+      const sameQuantity=quantity!==undefined && $('dItems').querySelector('[data-q="'+quantity+'"][data-d="'+b.dataset.d+'"]');
+      (sameQuantity || $('dCartTitle')).focus({preventScroll:true});
     }
   });
+  reset();
 }
 </script>
 <script>
