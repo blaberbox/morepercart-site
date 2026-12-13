@@ -13,3 +13,7 @@ The homepage declares the existing 180×180 app icon at `/apple-touch-icon.png` 
 The homepage leads with six capability panels covering the shopping journey and merchant workflow. Product and rewards panels use existing demo-store screenshots. The discount, after-payment, campaign and analytics previews use illustrative values. At narrow widths the panels stack. The section links work without JavaScript.
 
 Before updating public feature claims, read the private app repo’s `docs/SALES-AND-MARKETING.md`, `docs/app-store-listing.md`, `FEATURES.md`, `HANDOFF.md` and `docs/WORKLOG.md`. Keep Shopify approval and data-access conditions alongside the relevant claims. When handing off site work, update this README and the applicable project work log with what changed, verification and remaining work.
+
+## Waitlist, demo, and support copy
+
+The homepage delegates signup and confirmation to the hosted Google Form. The cart demo restores keyboard focus when a control is replaced. Keep the website reply promise aligned with merchant admin Help and use an email request for setup calls. The privacy policy is the source for data-sharing details.
