@@ -14,6 +14,10 @@ The homepage leads with six capability panels covering the shopping journey and 
 
 Before updating public feature claims, read the private app repo’s `docs/SALES-AND-MARKETING.md`, `docs/app-store-listing.md`, `FEATURES.md`, `HANDOFF.md` and `docs/WORKLOG.md`. Keep Shopify approval and data-access conditions alongside the relevant claims. When handing off site work, update this README and the applicable project work log with what changed, verification and remaining work.
 
+The December 19 refresh covers tiered bundle building, product block layouts, cart sharing, pairing rules, phone preview, a fallback after-payment offer, placement reporting and finished A/B tests. The help center now includes an Analytics guide. The 32 KB figure is the combined gzip size of the core and cart drawer scripts in the December 19 app checkout. The App Store launch still depends on the app’s release checklist.
+
+Run `python3 tools/build_pages.py` after editing a generated help page or the shared support header or footer. Keep new public pages in `sitemap.xml` and check their links from the homepage or help center.
+
 ## Waitlist, demo, and support copy
 
 The homepage delegates signup and confirmation to the hosted Google Form. The cart demo restores keyboard focus when a control is replaced. Keep the website reply promise aligned with merchant admin Help and use an email request for setup calls. The privacy policy is the source for data-sharing details.
