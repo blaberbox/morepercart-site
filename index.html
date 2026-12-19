@@ -132,8 +132,8 @@
 @media(max-width:760px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <section class="proofband" aria-label="Speed and pricing"><div class="wrap">
-  <div class="stats rv"><div><b>Lightweight</b>about 20&nbsp;KB, loaded after your page</div><div><b>99–100</b>Lighthouse score in our tests</div><div><b>0</b>leftover code when you uninstall</div><div><b>Flat</b>monthly price, never a share of sales</div></div>
-  <p class="fine">Speed figures from our own test store. Results vary by theme.</p>
+  <div class="stats rv"><div><b>Lightweight</b>about 32&nbsp;KB of compressed cart JavaScript</div><div><b>Overlay</b>the drawer opens over your page</div><div><b>0</b>leftover code when you uninstall</div><div><b>Flat</b>monthly price, never a share of sales</div></div>
+  <p class="fine">Measured for the core and drawer scripts. Optional storefront blocks load separately.</p>
 </div></section>
 
 <style>
@@ -165,11 +165,11 @@
         <div class="cap-copy">
           <p class="cap-stage">Product page</p>
           <h3 id="cap-discover-title">Help shoppers find what goes together.</h3>
-          <p>Show complementary products while shoppers are deciding what to buy.</p>
+          <p>Show complementary products in a grid, list, carousel or popup after a shopper adds an item.</p>
           <ul>
             <li>One-tap add, size and color pickers, and review stars where ratings are available.</li>
             <li>Use your own pairings or recommendations. Suggestions can learn from past orders where order-data access is available.</li>
-            <li>Skip sold-out and already-added products, and exclude products by tag.</li>
+            <li>Choose what happens after a shopper adds a suggestion, and show a countdown that follows the offer’s scheduled end time.</li>
           </ul>
         </div>
         <figure class="cap-screen">
@@ -184,7 +184,7 @@
           <ul>
             <li>Show the suggestion that unlocks the next reward first, and let shoppers add a suggested set together.</li>
             <li>Offer a choice of gifts, one-tap upgrades to a bigger size or set, and optional add-ons such as gift wrap.</li>
-            <li>Let shoppers apply discount codes and see their savings in the cart.</li>
+            <li>Let shoppers apply discount codes and see their savings. Enable Share cart to let them send a link with their selected items and quantities.</li>
           </ul>
         </div>
         <figure class="cap-screen">
@@ -195,9 +195,9 @@
         <div class="cap-copy">
           <p class="cap-stage">Discounts</p>
           <h3 id="cap-discounts-title">Create offers that apply at checkout.</h3>
-          <p>Build fixed bundles, mix-and-match sets, quantity breaks, gifts and spend rewards.</p>
+          <p>Build fixed bundles, mix-and-match sets, quantity breaks, gifts and spend rewards. Add a Build a bundle block to let shoppers assemble their own sets.</p>
           <ul>
-            <li>Give shoppers the best eligible MorePerCart product discount per line.</li>
+            <li>Set higher bundle discounts as shoppers add more units or different products. Show their progress and savings as they build.</li>
             <li>Set rules for combining supported promotions and exclude selected items from gift and spend thresholds.</li>
           </ul>
         </div>
@@ -216,7 +216,7 @@
           <h3 id="cap-after-payment-title">Give shoppers one more chance to say yes.</h3>
           <p>Show a related offer after payment or on the thank-you page.</p>
           <ul>
-            <li>On eligible after-payment orders, show the additional charge before shoppers confirm an item for the same order.</li>
+            <li>On eligible orders, show the additional charge before shoppers add an item to the same order. Set up a second offer for shoppers who decline the first.</li>
             <li>After-payment offers require Shopify approval for live stores. Thank-you offers depend on setup and applicable Shopify permissions.</li>
           </ul>
         </div>
@@ -236,9 +236,9 @@
           <h3 id="cap-campaigns-title">Plan the next sale and preview it first.</h3>
           <p>Start from seasonal templates or ready-made offers for clothing, beauty, food and home stores.</p>
           <ul>
-            <li>Set offer dates, pause campaigns, and import CSV product pairings as paused offers.</li>
+            <li>Schedule offers and target product pairings by cart contents or days of the week. Import CSV pairings as paused offers.</li>
             <li>Match your theme, choose layouts and fonts, and customize storefront wording and translations.</li>
-            <li>Preview changes before shoppers see them, restore a saved configuration, and check store health alerts.</li>
+            <li>Preview the cart on a phone or computer before shoppers see it, restore saved settings, and check store health alerts.</li>
           </ul>
         </div>
         <div class="cap-sample">
@@ -254,10 +254,10 @@
         <div class="cap-copy">
           <p class="cap-stage">Analytics and integrations</p>
           <h3 id="cap-measure-title">See what shoppers respond to.</h3>
-          <p>Track offer views and adds, compare offer versions, and use a holdout group to test impact.</p>
+          <p>Track offer views and adds, compare offer versions, and review finished A/B tests.</p>
           <ul>
-            <li>Review per-offer results, attributed order value and CSV exports. Revenue reporting depends on Shopify order-data access.</li>
-            <li>Connect supported events to Shopify Flow and Klaviyo, where configured.</li>
+            <li>Filter attributed sales by date and sales channel, see where shoppers added offers, and export offer and order-line reports where Shopify order data is available.</li>
+            <li>See connection status in Integrations, including Shopify Flow and Klaviyo. <a href="help-analytics.html">Learn how to read offer reports.</a></li>
           </ul>
         </div>
         <div class="cap-sample">
@@ -409,7 +409,7 @@
 </style>
 <section class="band faq" id="faq"><div class="wrap">
   <div class="side rv"><span class="label">FAQ</span><h2>Questions, answered.</h2><p>Something else? Email <a href="mailto:help@morepercart.com">help@morepercart.com</a>. A real person in Arizona replies within 1 business day, usually much sooner.</p></div>
-  <div class="rv"><details><summary>Will it slow down my store?</summary><p>No. The storefront script is lightweight (about 20&nbsp;KB) and loads after your page, and the drawer opens as an overlay, so nothing on your page jumps around.</p></details><details><summary>Will it work with my theme?</summary><p>MorePerCart uses Shopify theme app extensions and works with fetch- and XHR-based themes. “Match my theme” copies your colours and buttons in one click. If anything ever fails, your theme's own cart takes over.</p></details><details><summary>Can I try it without my customers seeing it?</summary><p>Yes. Preview mode shows MorePerCart only to you, so you can set everything up and test it on your live store first.</p></details><details><summary>What if I change a setting and don't like it?</summary><p>Settings history keeps your last 15 saves. Restore any of them with one click.</p></details><details><summary>Does it work with discount codes?</summary><p>Yes. Shoppers can enter codes in the cart, free gifts stay free with codes that are set to combine with other discounts, and codes don't stack with bundle deals unless you switch that on.</p></details><details><summary>How do I know it's making me money?</summary><p>Your dashboard shows the revenue your offers add, average order value with and without them, an A/B test, and how many times over the app has paid for itself.</p></details><details><summary>What happens if I uninstall?</summary><p>Nothing is left in your theme, because everything runs through theme app extensions. Your MorePerCart data is deleted when Shopify sends its deletion request after you uninstall.</p></details><details><summary>Does it collect my customers' personal data?</summary><p>No. MorePerCart never collects shoppers' names, emails, addresses or payment details. See our <a href="privacy.html">Privacy Policy</a>.</p></details><details><summary>Does it work in other languages and currencies?</summary><p>Yes. Shopper messages are built in for 7 languages, every word can be edited and translated, and amounts follow the shopper's currency.</p></details><details><summary>How do I get help?</summary><p>Email help@morepercart.com for a reply within 1 business day, use the help button inside the app, or ask for a free 20-minute setup call.</p></details></div>
+  <div class="rv"><details><summary>Will it slow down my store?</summary><p>The core and cart drawer scripts total about 32&nbsp;KB compressed and load after your page. The drawer opens over the page, so opening it doesn’t move the content underneath.</p></details><details><summary>Will it work with my theme?</summary><p>MorePerCart uses Shopify theme app extensions and works with fetch- and XHR-based themes. “Match my theme” copies your colours and buttons in one click. If anything ever fails, your theme's own cart takes over.</p></details><details><summary>Can I try it without my customers seeing it?</summary><p>Yes. Preview mode shows MorePerCart only to you, so you can set everything up and test it on your live store first.</p></details><details><summary>What if I change a setting and don't like it?</summary><p>Settings history keeps your last 15 saves. Restore any of them with one click.</p></details><details><summary>Does it work with discount codes?</summary><p>Yes. Shoppers can enter codes in the cart, free gifts stay free with codes that are set to combine with other discounts, and codes don't stack with bundle deals unless you switch that on.</p></details><details><summary>How do I know it's making me money?</summary><p>Your dashboard shows the revenue your offers add, average order value with and without them, an A/B test, and how many times over the app has paid for itself.</p></details><details><summary>What happens if I uninstall?</summary><p>Nothing is left in your theme, because everything runs through theme app extensions. Your MorePerCart data is deleted when Shopify sends its deletion request after you uninstall.</p></details><details><summary>Does it collect my customers' personal data?</summary><p>No. MorePerCart never collects shoppers' names, emails, addresses or payment details. See our <a href="privacy.html">Privacy Policy</a>.</p></details><details><summary>Does it work in other languages and currencies?</summary><p>Yes. Shopper messages are built in for 7 languages, every word can be edited and translated, and amounts follow the shopper's currency.</p></details><details><summary>How do I get help?</summary><p>Email help@morepercart.com for a reply within 1 business day, use the help button inside the app, or ask for a free 20-minute setup call.</p></details></div>
 </div></section>
 
 <style>
