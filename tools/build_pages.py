@@ -2,6 +2,7 @@
 Run from the repo root: python3 tools/build_pages.py
 """
 import html
+import json
 import re
 from pathlib import Path
 
@@ -178,15 +179,43 @@ EXTRA_CSS = """<style>
 """
 
 for slug, (title, desc, body) in PAGES.items():
-    head = re.sub(r'<meta name="claude:search"[^>]*>\n?', "", HEAD)
+    head = HEAD
+    search_titles = {
+        "help.html": "Shopify cart drawer and upsell help",
+        "help-getting-started.html": "Set up MorePerCart on Shopify",
+        "help-offers.html": "Shopify upsells, bundles and free gifts explained",
+        "help-analytics.html": "Track Shopify upsell revenue and A/B tests",
+        "help-drawer-not-showing.html": "Fix a missing Shopify cart drawer",
+        "help-free-gifts-and-codes.html": "Free gifts and discount codes on Shopify",
+        "help-import-pairings.html": "Import product pairings from another cart app",
+        "help-languages.html": "Shopify cart drawer languages and currencies",
+        "compare.html": "How to choose a Shopify cart upsell app",
+    }
+    label = search_titles.get(slug, title)
+    trail = [("MorePerCart", "")]
+    if slug.startswith("help-"):
+        trail.append(("Help center", "help.html"))
+    trail.append((title, slug))
+    crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList",
+              "itemListElement": [{"@type": "ListItem", "position": n, "name": name,
+                                   "item": "https://morepercart.com/" + path}
+                                  for n, (name, path) in enumerate(trail, 1)]}
     meta = (
-        f"<title>{html.escape(title)} | MorePerCart</title>\n"
+        f"<title>{html.escape(label)} | MorePerCart</title>\n"
         f'<meta name="description" content="{html.escape(desc)}">\n'
     )
+    meta += f'<script type="application/ld+json">{json.dumps(crumbs)}</script>\n'
     rest = base[base.index("</title>") + len("</title>\n") : base.index("</head>")]
-    rest = re.sub(r'<meta name="claude:search"[^>]*>\n?', "", rest)
+    rest = re.sub(r'<meta name="description"[^>]*>\n?', "", rest)
     rest = rest.replace('href="https://morepercart.com/support.html"', f'href="https://morepercart.com/{slug}"')
     crumb = '' if slug in ("help.html", "compare.html") else '<p class="crumb"><a href="help.html">Help center</a></p>\n'
+    if slug == "help-offers.html":
+        body += """
+<h2>Which offer fits your cart?</h2>
+<p>Start with the decision your shopper is making. If they have a camera in their cart, suggest a compatible memory card. If they regularly buy several packs of film, show a quantity break instead.</p>
+<p>For a threshold offer, try a cart just below the target. At $62 with a $75 free gift threshold, the shopper needs another $13. Make that amount clear and check what happens if they remove an item.</p>
+<p>Before launch, <a href="help-free-gifts-and-codes.html">check how gifts work with discount codes</a>. After launch, <a href="help-analytics.html">compare offer results by placement</a> before changing the next offer.</p>
+"""
     out = head + meta + rest + EXTRA_CSS + CHROME_TOP + '<main class="band"><div class="doc">\n' + crumb + body.strip() + "\n</div>" + FOOT
     (ROOT / slug).write_text(out)
     print(slug)
