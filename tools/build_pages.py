@@ -34,15 +34,19 @@ page("help.html", "Help center", "Step-by-step help for MorePerCart, the Shopify
 <p>Choosing an app? Read <a href="compare.html">what to compare in a cart upsell app</a>.</p>
 """)
 
-page("help-getting-started.html", "Getting started in 5 minutes", "How to install MorePerCart, switch on the cart drawer, add the product page block and test privately before shoppers see it.", """
+page("help-getting-started.html", "Getting started in 5 minutes", "How to install MorePerCart, switch on the cart drawer, add the product page block and check preview visibility and understand which discounts pause.", """
 <h1>Getting started in 5 minutes</h1>
 <ol class="list">
 <li><b>Install MorePerCart</b> from the Shopify App Store. You land on the app's Home page in your Shopify admin.</li>
+<li><b>Choose who sees the drawer.</b> In Cart drawer → Show to, choose <b>Theme editor and preview link</b> and save before enabling the embed. Anyone who opens the link can see the drawer in that tab.</li>
 <li><b>Switch on the cart drawer.</b> On Home, use <b>Open theme editor</b> in the setup checklist. The theme editor opens with the MorePerCart cart drawer selected under App embeds. Click <b>Save</b>.</li>
 <li><b>Optional: suggestions on product pages.</b> On Home, use <b>Add product page block</b> and add “You may also like” to your product template. Choose a grid, list or carousel and set columns for computers and phones. You can show suggestions on the page or in a popup after Add to cart. Save the theme.</li>
 <li><b>Set your free-shipping amount</b> in Settings so the progress bar matches your real shipping rates.</li>
-<li><b>Test privately first.</b> In Settings → Who sees MorePerCart, choose “Only me, for testing (preview)”. Switch to “Everyone (live)” when you're happy.</li>
+
 </ol>
+<h2>Before testing checkout</h2>
+<p>Preview is a visibility setting. <strong>Orders are real.</strong> After sync, preview stops new gifts and pauses bundle builders, other discounts, checkout offers and after-payment offers. An existing gift rule can still discount eligible gift lines. Check totals and stop before submitting an order.</p>
+<p>When ready for shoppers, select <b>Everyone (live)</b> and save. If you offer gifts, <a href="help-free-gifts-and-codes.html">enable the gift price check</a> before activating them.</p>
 <h2>Next steps</h2>
 <p>Create your first offer on the Offers page, or use one of the ready-made offers built from your own orders. See <a href="help-offers.html">offer types</a>.</p>
 <p>Use the Computer and Phone views in the cart drawer preview to check how your settings fit before going live.</p>
@@ -94,6 +98,9 @@ page("help-analytics.html", "Read your offer reports", "How to read MorePerCart 
 
 page("help-free-gifts-and-codes.html", "Free gifts and discount codes", "How MorePerCart free gifts are added and removed, how shoppers choose a gift, and how gifts work with discount codes.", """
 <h1>Free gifts and discount codes</h1>
+<h2>Before activating your first gift</h2>
+<p>In Shopify, open <b>Settings → Checkout → Checkout rules</b>. Enable <b>MorePerCart gift price check</b> and confirm it is active. Installing the app alone does not activate this rule. If you cannot find it, <a href="support.html">contact support</a> before enabling gifts.</p>
+<p>The rule warns shoppers when a gift is no longer free and asks them to return to the cart. It does not apply the discount itself.</p>
 <h2>How free gifts work</h2>
 <ul class="list">
 <li>When the cart reaches the amount you set, the gift is added at $0. If the cart drops below it, the gift is removed.</li>
@@ -102,8 +109,9 @@ page("help-free-gifts-and-codes.html", "Free gifts and discount codes", "How Mor
 <li>One gift per order, and the gift never counts toward its own amount.</li>
 </ul>
 <h2>With discount codes</h2>
-<p>Shoppers can enter codes in the cart (switch on the discount code box in Settings). The free gift is a Shopify automatic discount, so it stays free when the shopper's code is set to combine with product discounts in Shopify (Discounts → the code → Combinations).</p>
-<p>Bundle deals don't stack with codes unless you switch that on in Settings.</p>
+<p>Review <b>Discounts → the code → Combinations</b> in Shopify. Free gifts use a product discount. Shopify checks combinations by class. If a spend reward is active, a compatible order code can still combine even when the bundle code setting is off.</p>
+<h2>Test at the threshold</h2>
+<p>For a $75 gift, try $74 and then $75 in eligible items. Verify the gift costs $0 at checkout. Apply each code you intend to support. Return to the cart, remove an item and confirm that the gift disappears below the threshold. Stop before payment. If a gift shows a price, pause the offer and check the rule and combinations.</p>
 """)
 
 page("help-import-pairings.html", "Moving from another cart app: import your pairings", "Bring your product pairings from another Shopify cart or upsell app into MorePerCart with a CSV file.", """
@@ -142,7 +150,7 @@ page("help-drawer-not-showing.html", "The cart drawer isn't showing", "Troublesh
 <p>Work through these in order. MorePerCart's Home page also checks most of them for you.</p>
 <ol class="list">
 <li><b>Is the app embed on?</b> Theme editor → App embeds → MorePerCart cart drawer must be switched on, in your <b>published</b> theme. Publishing a new theme needs it switched on again.</li>
-<li><b>Is preview mode on?</b> In Settings → Who sees MorePerCart, “Only me” hides the drawer from everyone else.</li>
+<li><b>Is preview mode on?</b> In Cart drawer → Show to, check whether you selected Theme editor and preview link. Open the preview link in the same tab or use the theme editor.</li>
 <li><b>Is another cart app on?</b> Two cart drawers can fight over the cart. Turn off the one you don't want in App embeds.</li>
 <li><b>Does the drawer setting allow it?</b> Settings → the cart drawer must be on.</li>
 <li><b>Still nothing?</b> Your theme's own cart takes over whenever MorePerCart can't run, so shoppers can always buy. Email <a href="mailto:help@morepercart.com">help@morepercart.com</a> with your store address and we'll reply within 1 business day.</li>
@@ -155,19 +163,19 @@ page("compare.html", "What to compare in a cart upsell app", "A practical checkl
 <h2>1. How you pay</h2>
 <p>Some apps charge a flat monthly price; others take a share of the revenue they help create, which grows with your store. Work out both at your expected volume. <b>MorePerCart:</b> flat monthly plans billed by Shopify, never a percentage of sales.</p>
 <h2>2. Speed</h2>
-<p>Ask how large the storefront script is and when it loads. Test your store's speed with the app on and off. <b>MorePerCart:</b> the core and cart drawer scripts total about 32&nbsp;KB compressed and load after the page. The drawer opens as an overlay.</p>
+<p>Ask how large the storefront script is and when it loads. Test your store's speed with the app on and off. <b>MorePerCart:</b> the cart scripts load after the page. The drawer opens as an overlay.</p>
 <h2>3. Fit with your theme</h2>
 <p>Look for theme app extensions (nothing left in your theme after uninstalling) and for styling that matches your fonts and colours. <b>MorePerCart:</b> theme app extensions only, with “Match my theme” in one click.</p>
 <h2>4. What happens when something breaks</h2>
-<p>A cart app sits between shoppers and checkout. Ask what shoppers see if the app fails. <b>MorePerCart:</b> your theme's own cart takes over, and Home tells you.</p>
+<p>A cart app sits between shoppers and checkout. Ask what shoppers see if the app fails. <b>MorePerCart:</b> test the theme cart fallback and review the status on Home.</p>
 <h2>5. Shopper data</h2>
-<p>Check what the app stores about your customers. <b>MorePerCart:</b> no shopper names, emails, addresses or payment details; see the <a href="privacy.html">Privacy Policy</a>.</p>
+<p>Check what the app stores about your customers. <b>MorePerCart:</b> order reporting uses order details. Optional signups can send consented contact information to Shopify or Klaviyo. See the <a href="privacy.html">Privacy Policy</a>.</p>
 <h2>6. Support</h2>
 <p>Look at recent reviews for reply times and how bugs were handled. <b>MorePerCart:</b> real people in Arizona reply within 1 business day, usually much sooner. In-app help and free setup calls are available.</p>
 <h2>7. Switching</h2>
 <p>Ask how you get your setup in and out. <b>MorePerCart:</b> import product pairings from a CSV (<a href="help-import-pairings.html">how</a>), and copy settings between your stores.</p>
 <h2>8. Try before shoppers see it</h2>
-<p><b>MorePerCart:</b> preview mode shows the drawer only to you, and settings history lets you undo any change.</p>
+<p><b>MorePerCart:</b> preview the drawer in the theme editor or share a link with testers. Anyone with that link can view it. <a href="help-getting-started.html">Review preview limits</a> before testing.</p>
 """)
 
 EXTRA_CSS = """<style>
