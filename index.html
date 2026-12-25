@@ -15,16 +15,17 @@
 <meta property="og:url" content="https://morepercart.com/"><meta property="og:image" content="https://morepercart.com/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="MorePerCart: every cart, worth a little more"><meta name="twitter:description" content="MorePerCart helps Shopify merchants grow orders with product recommendations, cart rewards, bundles, after-payment offers and offer analytics."><meta name="twitter:image" content="https://morepercart.com/og-image.png">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "MorePerCart", "url": "https://morepercart.com/", "publisher": {"@type": "Organization", "@id": "https://coltonlabs.com/#organization", "name": "Colton Labs", "legalName": "Colton Labs LLC", "url": "https://coltonlabs.com/"}}, {"@type": "SoftwareApplication", "name": "MorePerCart", "applicationCategory": "BusinessApplication", "operatingSystem": "Shopify", "url": "https://morepercart.com/", "description": "Shopify product recommendations, cart rewards, bundles, after-payment upsells and offer analytics.", "publisher": {"@type": "Organization", "@id": "https://coltonlabs.com/#organization", "name": "Colton Labs", "legalName": "Colton Labs LLC", "url": "https://coltonlabs.com/"}}]}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:Inter;src:url(fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}</style>
 <link rel="stylesheet" href="styles.css">
 <style>
 #demo{background:white;border-radius:26px;overflow:hidden;text-align:center;scroll-margin-top:96px}
 #movie{display:block;width:100%;height:auto}
 #motion{font:inherit;font-size:14px;color:#0056ad;background:white;border:0;padding:8px 18px 16px;cursor:pointer}
 #motion:hover{text-decoration:underline}
-</style><link rel="stylesheet" href="motion/tour.css">
-<script defer src="motion/tour.js"></script>
+</style><link rel="stylesheet" href="motion/tour.css?v=2">
+<script defer src="motion/tour.js?v=2"></script>
 </head>
 <body>
 <script>document.documentElement.classList.add('js')</script>
@@ -38,7 +39,7 @@
 .hero{position:relative;overflow:hidden;background:#f5f5f7;padding:clamp(36px,5vw,64px) max(5vw,20px) clamp(40px,5vw,64px)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(28px,4vw,56px);align-items:center}
 .pill{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--ink);font-size:14px;font-weight:600;padding:7px 14px;border-radius:99px;box-shadow:inset 0 0 0 1px var(--line),var(--shadow)}
-.pill i{width:8px;height:8px;border-radius:50%;background:#ff7a1a;box-shadow:0 0 8px 1px rgba(255,122,26,.7);animation:twinkle 2.4s ease-in-out infinite}
+.pill i{width:8px;height:8px;border-radius:50%;background:#ff7a1a;box-shadow:0 0 8px 1px rgba(255,122,26,.7);animation:twinkle 2.4s ease-in-out 2}
 .hero h1{font-size:clamp(38px,4.8vw,60px);letter-spacing:-.04em;margin:18px 0 0;text-wrap:initial}
 .hero h1 em{font-style:normal;background:linear-gradient(90deg,#0071e3,#42a1ec);-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero .copy{text-align:center}
@@ -52,23 +53,23 @@
 .proof{display:none}
 .proof span::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--sky);margin-right:8px;vertical-align:2px}
 .stage{position:relative;padding:10px}
-.stage::after{content:"";position:absolute;inset:-6% -8%;background:radial-gradient(closest-side,rgba(255,138,40,.32),rgba(255,170,80,.1) 60%,transparent);z-index:0;pointer-events:none;animation:glow 4s ease-in-out infinite alternate}
+.stage::after{content:"";position:absolute;inset:-6% -8%;background:radial-gradient(closest-side,rgba(255,138,40,.32),rgba(255,170,80,.1) 60%,transparent);z-index:0;pointer-events:none;animation:glow 4s ease-in-out 2 alternate}
 @keyframes glow{from{opacity:.65;transform:scale(.97)}to{opacity:1;transform:scale(1.03)}}
 .live{position:absolute;z-index:2;top:-4px;left:50%;transform:translateX(-50%);display:inline-flex;align-items:center;gap:8px;background:#1d1d1f;color:#fff;font-size:13px;font-weight:600;padding:7px 14px;border-radius:99px;box-shadow:0 8px 20px -8px rgba(0,0,0,.5);white-space:nowrap}
-.live i{width:8px;height:8px;border-radius:50%;background:#30d158;box-shadow:0 0 0 0 rgba(48,209,88,.7);animation:pulse 1.8s infinite}
+.live i{width:8px;height:8px;border-radius:50%;background:#30d158;box-shadow:0 0 0 0 rgba(48,209,88,.7);animation:pulse 1.8s 2}
 @keyframes pulse{70%{box-shadow:0 0 0 8px rgba(48,209,88,0)}100%{box-shadow:0 0 0 0 rgba(48,209,88,0)}}
 .stage::before{content:none}
 @property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
 .ring{position:relative;z-index:1;max-width:460px;margin:0 auto;border-radius:26px}
 .ring::before{content:"";position:absolute;inset:-6px;border-radius:32px;z-index:-1;pointer-events:none;
  background:conic-gradient(from var(--a),transparent 0deg,transparent 200deg,rgba(255,122,26,.5) 260deg,#ff8a2a 300deg,#fff3e6 335deg,#ff8a2a 350deg,transparent 360deg);
- filter:blur(9px);animation:orbit 4s linear infinite}
+ filter:blur(9px);animation:none}
 .ring .tw{position:absolute;width:22px;height:22px;pointer-events:none;z-index:3;background:radial-gradient(circle,#fffdf3 0 18%,transparent 20%),conic-gradient(from 45deg,transparent 0 20deg,#ff8a2a 20deg 70deg,transparent 70deg 110deg,#ff8a2a 110deg 160deg,transparent 160deg 200deg,#ff8a2a 200deg 250deg,transparent 250deg 290deg,#ff8a2a 290deg 340deg,transparent 340deg);
- clip-path:polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%);filter:drop-shadow(0 0 4px rgba(255,122,26,.9));opacity:0;animation:twinkle 3s ease-in-out infinite}
+ clip-path:polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%);filter:drop-shadow(0 0 4px rgba(255,122,26,.9));opacity:0;animation:twinkle 3s ease-in-out 2}
 .ring .t1{top:-12px;left:14%}.ring .t2{top:26%;right:-12px;animation-delay:.8s}.ring .t3{bottom:-12px;right:22%;animation-delay:1.6s}.ring .t4{bottom:32%;left:-12px;animation-delay:2.3s}
 @keyframes orbit{to{--a:360deg}}
 @keyframes twinkle{0%,100%{opacity:.15;transform:scale(.6) rotate(0)}50%{opacity:1;transform:scale(1.15) rotate(20deg)}}
-.drawer{position:relative;z-index:1;background:linear-gradient(#fff,#fff) padding-box,conic-gradient(from var(--a),#ffc49a 0deg,#ffc49a 240deg,#ff7a1a 300deg,#fff3e6 335deg,#ff7a1a 350deg,#ffc49a 360deg) border-box;border:3px solid transparent;border-radius:26px;padding:26px 22px 18px;box-shadow:0 0 0 6px rgba(255,122,26,.10),0 40px 90px -30px rgba(160,70,0,.35),inset 0 1px 0 rgba(255,255,255,.9);animation:orbit 4s linear infinite;font-size:15px;max-width:460px;margin:0 auto;text-align:left}
+.drawer{position:relative;z-index:1;background:linear-gradient(#fff,#fff) padding-box,conic-gradient(from var(--a),#ffc49a 0deg,#ffc49a 240deg,#ff7a1a 300deg,#fff3e6 335deg,#ff7a1a 350deg,#ffc49a 360deg) border-box;border:3px solid transparent;border-radius:26px;padding:26px 22px 18px;box-shadow:0 0 0 6px rgba(255,122,26,.10),0 40px 90px -30px rgba(160,70,0,.35),inset 0 1px 0 rgba(255,255,255,.9);animation:none;font-size:15px;max-width:460px;margin:0 auto;text-align:left}
 .drawer h2{font-size:19px;display:flex;justify-content:space-between;align-items:baseline;margin-bottom:14px}
 .drawer h2 span:last-child{color:var(--soft);font:400 14px Inter,sans-serif}
 .ship{font-size:14px;color:var(--soft);margin-bottom:8px;min-height:22px}.ship b{color:var(--ink)}
@@ -118,8 +119,8 @@
   <div class="stage">
     <span class="live"><i></i>MorePerCart in action</span>
     <div class="ring"><span class="tw t1"></span><span class="tw t2"></span><span class="tw t3"></span><span class="tw t4"></span><div id="demo">
-      <img id="movie" width="520" height="540" src="img/cart-still.webp" alt="A shopper adds a $285 bag. The cart drawer recommends $145 sunglasses. Adding them brings the subtotal to $430 and unlocks free shipping.">
-      <button id="motion" type="button">Play animation</button>
+      <img id="movie" fetchpriority="high" width="520" height="540" src="img/cart-still.webp" alt="A shopper adds a $285 bag. The cart drawer recommends $145 sunglasses. Adding them brings the subtotal to $430 and unlocks free shipping.">
+      <button id="motion" type="button" hidden>Play animation</button>
     </div></div>
   </div>
 </div><div class="band-b"></div></section>
@@ -187,7 +188,7 @@
             <li>Offer a choice of gifts, one-tap upgrades to a bigger size or set, and optional add-ons such as gift wrap.</li>
             <li>Let shoppers apply discount codes and see their savings. Enable Share cart to let them send a link with their selected items and quantities.</li>
           </ul></details><div class="guide-links"><a href="cart-rewards.html">Gift and reward examples →</a></div></div>
-<figure class="reel"><img src="motion/gift.webp" alt="A second gift replaces the first" width="600" height="480" loading="lazy"><figcaption>Illustrative demo<button type="button">Play animation</button></figcaption></figure></article>
+<figure class="reel"><img src="motion/gift.webp" alt="A second gift replaces the first" width="600" height="480" loading="lazy"><figcaption>Illustrative demo<button type="button" hidden>Play animation</button></figcaption></figure></article>
       <article class="cap-card" id="cap-discounts" aria-labelledby="cap-discounts-title">
         <div class="cap-copy">
           <p class="cap-stage">Discounts</p>
@@ -197,7 +198,7 @@
             <li>Set higher bundle discounts as shoppers add more units or different products. Show their progress and savings as they build.</li>
             <li>Set rules for combining supported promotions and exclude selected items from gift and spend thresholds.</li>
           </ul></details><div class="guide-links"><a href="bundles.html">Bundle examples →</a></div></div>
-<figure class="reel"><img src="motion/bundle.webp" alt="Three items unlock 15% off" width="600" height="480" loading="lazy"><figcaption>Illustrative demo<button type="button">Play animation</button></figcaption></figure></article>
+<figure class="reel"><img src="motion/bundle.webp" alt="Three items unlock 15% off" width="600" height="480" loading="lazy"><figcaption>Illustrative demo<button type="button" hidden>Play animation</button></figcaption></figure></article>
       <article class="cap-card" id="cap-after-payment" aria-labelledby="cap-after-payment-title">
         <div class="cap-copy">
           <p class="cap-stage">After checkout</p>
@@ -429,20 +430,7 @@ footer .footer-heading{color:#1d1d1f;font:600 13px Inter,sans-serif;margin:4px 0
   <div class="legal"><span>Copyright © 2026 MorePerCart. All rights reserved. · Built by <a href="https://coltonlabs.com/">Colton Labs</a></span><span>Shopify is a trademark of Shopify Inc. MorePerCart is not affiliated with Shopify.</span></div>
 </div></footer>
 
-<script>
-{
-  const movie = document.querySelector('#movie');
-  const toggle = document.querySelector('#motion');
-  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-  function showMotion(active) {
-    movie.src = active ? 'img/cart-loop.gif' : 'img/cart-still.webp';
-    toggle.textContent = active ? 'Stop animation' : 'Play animation';
-  }
-  toggle.onclick = () => showMotion(!movie.src.endsWith('.gif'));
-  reduced.onchange = () => showMotion(!reduced.matches);
-  showMotion(!reduced.matches);
-}
-</script>
+
 <script>
 {
   const hd=document.querySelector('header.top');let last=window.scrollY;

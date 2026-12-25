@@ -55,3 +55,12 @@
 @media(prefers-reduced-motion:no-preference){
 .offer-chart.enter span{animation:growBar 1.3s ease-out}
 }
+
+.reel,#demo{position:relative}
+.reel video,#demo video{display:block;position:absolute;inset:0 0 auto;width:100%;height:auto;opacity:0;pointer-events:none}
+.reel video.ready,#demo video.ready{opacity:1}
+.reel button,#motion{min-height:44px}
+.tour header a,.tour footer a{display:inline-flex;align-items:center;min-height:44px}
+.tour .word{display:block;line-height:44px}
+.tour h1,.tour h2{text-wrap:balance}
+.legal a{text-decoration:underline;text-underline-offset:3px}
