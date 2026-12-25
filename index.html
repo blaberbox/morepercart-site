@@ -18,7 +18,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
-</head>
+<style>
+#demo{background:white;border-radius:26px;overflow:hidden;text-align:center;scroll-margin-top:96px}
+#movie{display:block;width:100%;height:auto}
+#motion{font:inherit;font-size:14px;color:#0056ad;background:white;border:0;padding:8px 18px 16px;cursor:pointer}
+#motion:hover{text-decoration:underline}
+</style></head>
 <body>
 <script>document.documentElement.classList.add('js')</script>
 <header class="top"><div class="wrap">
@@ -105,20 +110,14 @@
       <div class="gt"><svg viewBox="0 0 120 44" aria-hidden="true"><path d="M60 4l16 6v11c0 10-7 17-16 20-9-3-16-10-16-20V10z" fill="#f0f7ff" stroke="#0071e3" stroke-width="2.5" stroke-linejoin="round"/><path d="M53 22l5 5 9-10" fill="none" stroke="#0071e3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 34C22 30 30 16 32 6c-12 4-20 14-22 28z" fill="#6fb4f2"/><path d="M10 34L28 12" stroke="#fff" stroke-width="1.6"/></svg><b>Feather-light and safe</b><span>Preview mode, undo and a clean uninstall.</span></div>
       <div class="gt"><svg viewBox="0 0 120 44" aria-hidden="true"><rect x="10" y="28" width="14" height="14" rx="3" fill="#e8e8ed"/><rect x="32" y="22" width="14" height="20" rx="3" fill="#e8e8ed"/><rect x="54" y="16" width="14" height="26" rx="3" fill="#d2d2d7"/><rect x="76" y="9" width="14" height="33" rx="3" fill="#6fb4f2"/><rect x="98" y="2" width="14" height="40" rx="3" fill="#0071e3"/></svg><b>Track results</b><span>Compare sales by offer.</span></div>
     </div>
-    <div class="ctas"><a class="btn" href="#waitlist">Join the waitlist</a><a class="btn ghost" href="#demo">Try the live demo</a></div>
+    <div class="ctas"><a class="btn" href="#waitlist">Join the waitlist</a><a class="btn ghost" href="#demo">Watch the demo</a></div>
     <div class="proof"><span>Feather-light, loads after your page</span><span>No code, no theme edits</span><span>Never a cut of your sales</span></div>
   </div>
   <div class="stage">
-    <span class="live"><i></i>Live demo · try it</span>
-    <div class="ring"><span class="tw t1"></span><span class="tw t2"></span><span class="tw t3"></span><span class="tw t4"></span><div class="drawer" id="demo" role="region" aria-label="Interactive demo of the MorePerCart cart drawer">
-      <h2 id="dCartTitle" tabindex="-1"><span>Your cart</span><span id="dCount">1 item</span></h2>
-      <div class="ship" id="dShip" aria-live="polite"></div>
-      <div class="bar"><i id="dBar"></i></div>
-      <div id="dItems"></div>
-      <p class="sugh">You may also like</p>
-      <div id="dSugs"></div>
-      <div class="total"><span>Subtotal</span><span class="price" id="dTotal"></span></div>
-      <div class="sample">Live demo with sample products. Tap Add. <button type="button" id="dReset">Reset</button></div>
+    <span class="live"><i></i>MorePerCart in action</span>
+    <div class="ring"><span class="tw t1"></span><span class="tw t2"></span><span class="tw t3"></span><span class="tw t4"></span><div id="demo">
+      <img id="movie" width="520" height="540" src="img/cart-still.webp" alt="A shopper adds a $285 bag. The cart drawer recommends $145 sunglasses. Adding them brings the subtotal to $430 and unlocks free shipping.">
+      <button id="motion" type="button">Play animation</button>
     </div></div>
   </div>
 </div><div class="band-b"></div></section>
@@ -442,65 +441,16 @@ footer .footer-heading{color:#1d1d1f;font:600 13px Inter,sans-serif;margin:4px 0
 
 <script>
 {
-  const ICON={
-    tee:'<svg width="34" height="34" viewBox="0 0 34 34"><path d="M9 7l4-3h8l4 3 5 5-4 4-3-2v16H11V14l-3 2-4-4z" fill="#ff9a52"/></svg>',
-    jog:'<svg width="34" height="34" viewBox="0 0 34 34"><path d="M10 5h14l2 24h-7l-2-12-2 12H8z" fill="#6fa8dc"/></svg>',
-    hat:'<svg width="30" height="30" viewBox="0 0 30 30"><path d="M5 20c0-7 4.5-12 10-12s10 5 10 12z" fill="#f2b33d"/><rect x="3" y="19" width="24" height="4" rx="2" fill="#d99a22"/></svg>',
-    tote:'<svg width="30" height="30" viewBox="0 0 30 30"><path d="M10 11V8a5 5 0 0 1 10 0v3" fill="none" stroke="#7bbf9a" stroke-width="2.4"/><rect x="5" y="11" width="20" height="15" rx="3" fill="#9fd4b5"/></svg>',
-    band:'<svg width="30" height="30" viewBox="0 0 30 30"><path d="M4 18c3-8 19-8 22 0" fill="none" stroke="#e58fb0" stroke-width="4" stroke-linecap="round"/><circle cx="22" cy="12" r="4" fill="#f3b6cc"/></svg>',
-    sock:'<svg width="30" height="30" viewBox="0 0 30 30"><path d="M11 3h8v13l4 5a4 4 0 0 1-6 5l-6-7z" fill="#b9a6e8"/></svg>'
-  };
-  const P={
-    tee:{n:'Organic cotton tee',p:28,v:'Size 4T'},
-    tote:{n:'Canvas mini tote',p:24,colors:['Sage','Sand']},
-    hat:{n:'Sun hat',p:16,colors:['Sunflower','Sky']},
-    jog:{n:'Everyday joggers',p:32,sizes:['2T','3T','4T']},
-    band:{n:'Soft headband',p:12,colors:['Rose','Lilac']}
-  };
-  const SHIP=50, GIFT=80, GIFTP={n:'Cozy socks',k:'sock'};
-  const $=id=>document.getElementById(id), money=n=>'$'+n.toFixed(2);
-  let cart;
-  const reset=()=>{cart=[{k:'tee',q:1,v:P.tee.v}];draw();};
-  const sub=()=>cart.reduce((s,l)=>s+P[l.k].p*l.q,0);
-  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  function draw(){
-    const t=sub(), gift=t>=GIFT, n=cart.reduce((s,l)=>s+l.q,0)+(gift?1:0);
-    $('dCount').textContent=n+(n==1?' item':' items');
-    let msg,pct;
-    if(t<SHIP){msg="You're <b>"+money(SHIP-t)+" away</b> from free shipping";pct=t/SHIP;}
-    else if(!gift){msg="Free shipping unlocked. <b>"+money(GIFT-t)+" away</b> from a free gift";pct=(t-SHIP)/(GIFT-SHIP);}
-    else{msg="<b>Free shipping and your free gift</b> are unlocked";pct=1;}
-    $('dShip').innerHTML=msg;$('dBar').style.width=Math.max(6,pct*100)+'%';
-    let rows=cart.map((l,i)=>'<div class="item"><div class="thumb">'+ICON[l.k]+'</div><div>'+esc(P[l.k].n)+(l.v?'<br><small>'+esc(l.v)+'</small>':'')+
-      '<div class="qty"><button type="button" data-q="'+i+'" data-d="-1" aria-label="Decrease quantity">−</button><span>'+l.q+'</span><button type="button" data-q="'+i+'" data-d="1" aria-label="Increase quantity">+</button></div></div>'+
-      '<div><div class="price">'+money(P[l.k].p*l.q)+'</div><button type="button" class="rm" data-r="'+i+'">Remove</button></div></div>').join('');
-    if(gift)rows+='<div class="item"><div class="thumb">'+ICON[GIFTP.k]+'</div><div>'+GIFTP.n+'<br><small>Your free gift</small></div><div class="price free">Free</div></div>';
-    $('dItems').innerHTML=rows||'<p class="empty">Your cart is empty.</p>';
-    const inCart=new Set(cart.map(l=>l.k)), gap=t<SHIP?SHIP-t:(!gift?GIFT-t:0);
-    let pool=Object.keys(P).filter(k=>!inCart.has(k)).sort((a,b)=>P[a].p-P[b].p);
-    let closer=gap>0?pool.find(k=>P[k].p>=gap):null;
-    if(closer)pool=[closer,...pool.filter(k=>k!==closer)];
-    pool=pool.slice(0,2);
-    $('dSugs').innerHTML=pool.map(k=>{const o=P[k],opts=o.sizes||o.colors;const isGap=k===closer;
-      return '<div class="sug'+(isGap?' gap':'')+'"><div class="thumb">'+ICON[k]+'</div><div>'+(isGap?'<span class="badge">'+(t<SHIP?'Unlocks free shipping':'Unlocks your free gift')+'</span><br>':'')+'<b>'+esc(o.n)+'</b><small>'+money(o.p)+'</small>'+
-      (opts?'<select data-s="'+k+'" aria-label="'+(o.sizes?'Size':'Colour')+' for '+esc(o.n)+'">'+opts.map(x=>'<option>'+x+'</option>').join('')+'</select>':'')+
-      '</div><button type="button" class="add" data-a="'+k+'">Add</button></div>';}).join('')||'<p class="empty">Nothing else to suggest.</p>';
-    $('dTotal').textContent=money(t);
+  const movie = document.querySelector('#movie');
+  const toggle = document.querySelector('#motion');
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  function showMotion(active) {
+    movie.src = active ? 'img/cart-loop.gif' : 'img/cart-still.webp';
+    toggle.textContent = active ? 'Stop animation' : 'Play animation';
   }
-  $('demo').addEventListener('click',e=>{
-    const b=e.target.closest('button');if(!b)return;
-    if(b.dataset.a){const k=b.dataset.a,sel=$('demo').querySelector('select[data-s="'+k+'"]');
-      const v=sel?((P[k].sizes?'Size ':'')+sel.value):'';cart.push({k,q:1,v});draw();}
-    else if(b.dataset.q!==undefined){const l=cart[+b.dataset.q];l.q+=+b.dataset.d;if(l.q<1)cart.splice(+b.dataset.q,1);draw();}
-    else if(b.dataset.r!==undefined){cart.splice(+b.dataset.r,1);draw();}
-    else if(b.id==='dReset'){reset();}
-    if(e.detail===0 && !b.isConnected){
-      const quantity=b.dataset.q;
-      const sameQuantity=quantity!==undefined && $('dItems').querySelector('[data-q="'+quantity+'"][data-d="'+b.dataset.d+'"]');
-      (sameQuantity || $('dCartTitle')).focus({preventScroll:true});
-    }
-  });
-  reset();
+  toggle.onclick = () => showMotion(!movie.src.endsWith('.gif'));
+  reduced.onchange = () => showMotion(!reduced.matches);
+  showMotion(!reduced.matches);
 }
 </script>
 <script>
