@@ -25,3 +25,9 @@ The homepage delegates signup and confirmation to the hosted Google Form. The ca
 ## Shared brand system
 
 Use the [Colton Labs master guidelines](https://github.com/blaberbox/colton-labs-website/tree/main/docs/brand). Keep [brand.css](brand.css) aligned with the studio palette. MorePerCart uses orange for its product accent.
+
+## Website work log
+
+Rewrote feature, help and support copy around example orders. Keep the $285 bag and $145 sunglasses consistent with the cart demo. Edit help and comparison examples in tools/build_pages.py and regenerate them from support.html. Each page links to all three brands before the footer. Keep the local GIF and SVG pairs together for motion preferences and the pause control.
+
+Local checks covered all 15 pages at 320, 390, 768 and 1440 pixels, internal links, structured data, animated logos and reduced motion. Recheck deployment on morepercart.com after a Pages build. Shopify launch status and app permissions remain separate.

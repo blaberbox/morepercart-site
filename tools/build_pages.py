@@ -21,159 +21,159 @@ def page(slug, title, desc, body):
 
 page("help.html", "Help center", "Step-by-step help for MorePerCart, the Shopify cart drawer and upsell app: setup, offers, free gifts, importing pairings, languages and troubleshooting.", """
 <h1>Help center</h1>
-<p>Short, practical guides for setting up and running MorePerCart. Can't find an answer? Email <a href="mailto:help@morepercart.com">help@morepercart.com</a> and a real person in Arizona replies within 1 business day, usually much sooner.</p>
+<p>Start with setup or pick a question below. Still stuck? Email <a href="mailto:help@morepercart.com">help@morepercart.com</a> and a real person in Arizona replies within 1 business day, usually much sooner.</p>
 <ol class="list">
-<li><a href="help-getting-started.html">Getting started in 5 minutes</a></li>
-<li><a href="help-offers.html">Offer types and when to use each</a></li>
+<li><a href="help-getting-started.html">Set up your first cart</a></li>
+<li><a href="help-offers.html">Which offer should I use?</a></li>
 <li><a href="help-analytics.html">Read your offer reports</a></li>
 <li><a href="help-free-gifts-and-codes.html">Free gifts and discount codes</a></li>
-<li><a href="help-import-pairings.html">Moving from another cart app: import your pairings</a></li>
+<li><a href="help-import-pairings.html">Import product suggestions from a spreadsheet</a></li>
 <li><a href="help-languages.html">Languages and currencies</a></li>
 <li><a href="help-drawer-not-showing.html">The cart drawer isn't showing</a></li>
 </ol>
-<p>Choosing an app? Read <a href="compare.html">what to compare in a cart upsell app</a>.</p>
+<p>Choosing an app? Read <a href="compare.html">how to compare Shopify cart apps</a>.</p>
 """)
 
-page("help-getting-started.html", "Getting started in 5 minutes", "How to install MorePerCart, switch on the cart drawer, add the product page block and check preview visibility and understand which discounts pause.", """
-<h1>Getting started in 5 minutes</h1>
+page("help-getting-started.html", "Set up your first cart", "Set up your Shopify cart, add a product suggestion and check what shoppers can see before launch.", """
+<h1>Set up your first cart</h1>
 <ol class="list">
-<li><b>Install MorePerCart</b> from the Shopify App Store. You land on the app's Home page in your Shopify admin.</li>
+<li><b>Install MorePerCart</b> from the Shopify App Store once it launches. Open the app in your Shopify admin.</li>
 <li><b>Choose who sees the drawer.</b> In Cart drawer → Show to, choose <b>Theme editor and preview link</b> and save before enabling the embed. Anyone who opens the link can see the drawer in that tab.</li>
 <li><b>Switch on the cart drawer.</b> On Home, use <b>Open theme editor</b> in the setup checklist. The theme editor opens with the MorePerCart cart drawer selected under App embeds. Click <b>Save</b>.</li>
-<li><b>Optional: suggestions on product pages.</b> On Home, use <b>Add product page block</b> and add “You may also like” to your product template. Choose a grid, list or carousel and set columns for computers and phones. You can show suggestions on the page or in a popup after Add to cart. Save the theme.</li>
-<li><b>Set your free-shipping amount</b> in Settings so the progress bar matches your real shipping rates.</li>
+<li><b>Optional product suggestions</b> On Home, use <b>Add product page block</b> and add “You may also like” to your product template. For example, show straps on a bag page or in a popup after someone adds the bag. Choose a grid, list or carousel, set the columns for phones and computers, then save.</li>
+<li><b>Set your free-shipping amount</b> in Settings. If your store offers free shipping at $75, enter $75 so the cart shows the right amount.</li>
 
 </ol>
 <h2>Before testing checkout</h2>
-<p>Preview is a visibility setting. <strong>Orders are real.</strong> After sync, preview stops new gifts and pauses bundle builders, other discounts, checkout offers and after-payment offers. An existing gift rule can still discount eligible gift lines. Check totals and stop before submitting an order.</p>
+<p>Preview controls who sees the cart. <strong>Orders are real.</strong> Once your settings update, preview stops new gifts and pauses bundle builders, other discounts and offers at checkout or after payment. An existing gift rule can still discount a gift in the cart. Check the total and stop before placing the order.</p>
 <p>When ready for shoppers, select <b>Everyone (live)</b> and save. If you offer gifts, <a href="help-free-gifts-and-codes.html">enable the gift price check</a> before activating them.</p>
 <h2>Next steps</h2>
-<p>Create your first offer on the Offers page, or use one of the ready-made offers built from your own orders. See <a href="help-offers.html">offer types</a>.</p>
+<p>On the Offers page, try suggesting a strap with a bag. You can also start with an offer based on past orders if order data is available. See <a href="help-offers.html">offer types</a>.</p>
 <p>Use the Computer and Phone views in the cart drawer preview to check how your settings fit before going live.</p>
 <p>Prefer a hand? Email us to request a free setup call and we’ll reply to arrange a time.</p>
 """)
 
-page("help-offers.html", "Offer types and when to use each", "The offer types in MorePerCart: pairings, bundles, quantity breaks, free gifts, add-ons, spend more save more, upgrades, thank-you and after-payment offers.", """
-<h1>Offer types and when to use each</h1>
+page("help-offers.html", "Which offer should I use?", "See how to suggest a strap with a bag, offer a discount on a set, add a free gift or show one more item after payment.", """
+<h1>Which offer should I use?</h1>
 <p>Create offers on the Offers page with <b>Create offer</b>. Without any offers, the cart drawer still suggests products using Shopify's own recommendations.</p>
 <h2>In the cart and on product pages</h2>
 <ul class="list">
-<li><b>Pairs well with</b>: choose what to suggest when a product is in the cart or being viewed. Best for accessories and refills.</li>
-<li><b>Bundle discount</b>: a discount when products are bought together, as a fixed set or “any 2 of these”.</li>
-<li><b>Quantity break</b>: buy more, save more on the same product or a group of products.</li>
-<li><b>Free gift</b>: a gift added at $0 when the cart reaches an amount, with up to 3 levels and an optional choice of gifts. See <a href="help-free-gifts-and-codes.html">free gifts and codes</a>.</li>
-<li><b>Add-on</b>: a one-tick extra above the checkout button, such as gift wrap.</li>
-<li><b>Spend more, save more</b>: a percentage off orders over an amount, shown on the rewards bar.</li>
-<li><b>Upgrade</b>: offers a better version of an item already in the cart.</li>
+<li><b>Pairs well with</b> — Show a matching strap when someone views a bag or adds it to the cart.</li>
+<li><b>Bundle discount</b> — Offer 10% off a bag and strap together, or let shoppers pick any two accessories.</li>
+<li><b>Quantity break</b> — Give 15% off three pairs of socks. Count one product or a group of products.</li>
+<li><b>Free gift</b> — Add a gift at $0 when shoppers spend enough. Set up to three levels and let shoppers choose a gift. See <a href="help-free-gifts-and-codes.html">free gifts and codes</a>.</li>
+<li><b>Add-on</b> — Let shoppers check a box to add $8 gift wrap before checkout.</li>
+<li><b>Spend more, save more</b> — Show “Spend $100, save 10%” on the rewards bar.</li>
+<li><b>Upgrade</b> — Let shoppers switch from a small bag to a larger one in the cart.</li>
 </ul>
 <h2>Let shoppers build a bundle</h2>
 <ol class="list">
-<li>Create a mix-and-match bundle. Choose whether to count units or different products and set the quantities and discounts for each tier.</li>
+<li>Choose whether two identical items count as a set or shoppers need two different products. Try 10% off two and 15% off three.</li>
 <li>In Shopify’s theme editor, add the <b>Build a bundle</b> app block and enter the offer’s name. You can group items by product type and show a summary with progress, savings and the bundle total.</li>
-<li>Preview the bundle and test a cart below and above each tier before going live.</li>
+<li>Preview the bundle. Try one, two and three items to check each price before launch.</li>
 </ol>
 <h2>After checkout</h2>
 <ul class="list">
-<li><b>Thank-you page offer</b>: a product recommendation on the order confirmation with a link to the storefront. Requires the thank-you app block and applicable Shopify permissions.</li>
-<li><b>After payment</b>: an offer between payment and order confirmation for eligible orders. The shopper sees the additional charge before adding the product to the same order. You can configure a second offer to show if the shopper declines the first. Live stores need Shopify approval and must choose MorePerCart as the post-purchase app in checkout settings.</li>
+<li><b>Thank-you page offer</b> — Suggest filters on the confirmation page after someone buys coffee. The link takes them back to your store. You need the thank-you page block and the right Shopify permissions.</li>
+<li><b>After payment</b> — On eligible orders, offer a coffee sampler before the confirmation page. Shoppers see the extra charge before adding it to the same order. If they decline, you can offer something else. Live stores need Shopify approval and must select MorePerCart as the post-purchase app in checkout settings.</li>
 </ul>
-<h2>Timing and targeting</h2>
-<p>Any offer can have a start and end date. The Offers page also lists seasonal offers with dates set, and starting offers for your kind of store.</p>
+<h2>Choose who sees an offer and when</h2>
+<p>Give an offer a start and end date. For example, run a gift offer for one weekend. The Offers page includes seasonal examples and ideas for your type of store.</p>
 <p>For a <b>Pairs well with</b> offer, you can match a product tag, vendor or collection in the cart and limit the offer by cart item count or day of the week. Day rules use your store’s time zone.</p>
 <p>Which offer types your plan includes is shown on the Plans page.</p>
 """)
 
-page("help-analytics.html", "Read your offer reports", "How to read MorePerCart Analytics, compare sales by placement, export CSV reports and review finished A/B tests.", """
+page("help-analytics.html", "Read your offer reports", "See which suggestions shoppers add and buy, download reports and compare two offers in MorePerCart.", """
 <h1>Read your offer reports</h1>
-<p>Open <b>Analytics</b> in MorePerCart. Offer views and adds show how shoppers interact with suggestions. Sales figures depend on Shopify order-data access.</p>
+<p>Open <b>Analytics</b> in MorePerCart. See how often shoppers saw an offer and added the item. To show sales, the app needs access to Shopify orders.</p>
 <h2>Choose what to include</h2>
 <p>Use a preset period or select <b>From</b> and <b>To</b>. Choose <b>Online store only</b> to focus on that channel, then select <b>Show</b>. Older orders with no recorded sales channel are excluded from that filter.</p>
 <h2>See where shoppers added offers</h2>
-<p>The placement report breaks down sales by where shoppers added the offer. Suggestions added from the Suggestions app block are reported under that block wherever you place it. After-payment sales are reported separately as estimates.</p>
-<p>With report data available, use <b>Download CSV</b> for performance by offer or <b>Download order lines</b> for attributed line items.</p>
-<h2>Read attribution and A/B results</h2>
-<p>Direct sales count items added from an offer. Assisted sales count other purchases after a suggestion click within your chosen window, when the shopper allows tracking. You can turn <b>Count assisted sales</b> off in Settings.</p>
-<p>Use <b>Finished A/B tests</b> to see past test dates and results. Compare test groups to estimate lift. The reporting totals describe sales linked to offers.</p>
+<p>If shoppers add sunglasses from the cart, look under the cart in your report. If they use the Suggestions block, look under that block wherever you put it. Sales after payment appear separately as estimates.</p>
+<p>With report data available, use <b>Download CSV</b> for performance by offer or <b>Download order lines</b> to see individual items linked to offers.</p>
+<h2>Which sales count?</h2>
+<p>A shopper adds suggested sunglasses and buys them. That’s a direct sale. If they click a suggestion and buy something else within the time you set, that can count as an assisted sale if they allow tracking. You can turn <b>Count assisted sales</b> off in Settings.</p>
+<p>Use <b>Finished A/B tests</b> to compare two versions over the same dates. For example, did more shoppers buy a strap or sunglasses with their bag? Sales linked to an offer don’t tell you how many would have happened anyway.</p>
 """)
 
 page("help-free-gifts-and-codes.html", "Free gifts and discount codes", "How MorePerCart free gifts are added and removed, how shoppers choose a gift, and how gifts work with discount codes.", """
 <h1>Free gifts and discount codes</h1>
 <h2>Before activating your first gift</h2>
 <p>In Shopify, open <b>Settings → Checkout → Checkout rules</b>. Enable <b>MorePerCart gift price check</b> and confirm it is active. Installing the app alone does not activate this rule. If you cannot find it, <a href="support.html">contact support</a> before enabling gifts.</p>
-<p>The rule warns shoppers when a gift is no longer free and asks them to return to the cart. It does not apply the discount itself.</p>
+<p>If a gift shows a price at checkout, this rule warns shoppers to go back to the cart. The rule itself doesn’t make the gift free.</p>
 <h2>How free gifts work</h2>
 <ul class="list">
 <li>When the cart reaches the amount you set, the gift is added at $0. If the cart drops below it, the gift is removed.</li>
-<li>With several levels, the gift is swapped for the next one as the cart grows.</li>
+<li>For example, give a cloth at $400. At $700, replace it with a case.</li>
 <li>You can let shoppers choose between up to 3 gifts at each level.</li>
-<li>One gift per order, and the gift never counts toward its own amount.</li>
+<li>Each order gets one gift. Its price never helps the shopper qualify.</li>
 </ul>
 <h2>With discount codes</h2>
-<p>Review <b>Discounts → the code → Combinations</b> in Shopify. Free gifts use a product discount. Shopify checks combinations by class. If a spend reward is active, a compatible order code can still combine even when the bundle code setting is off.</p>
-<h2>Test at the threshold</h2>
-<p>For a $75 gift, try $74 and then $75 in eligible items. Verify the gift costs $0 at checkout. Apply each code you intend to support. Return to the cart, remove an item and confirm that the gift disappears below the threshold. Stop before payment. If a gift shows a price, pause the offer and check the rule and combinations.</p>
+<p>Review <b>Discounts → the code → Combinations</b> in Shopify. Gifts use a product discount. Shopify checks which types of discounts can work together. For example, a code for 10% off the order may still work with a spending reward even if you turn off codes for bundles.</p>
+<h2>Try a cart just below the gift amount</h2>
+<p>If the gift starts at $75, try $74 and then $75 in products that count. At $75, check that the gift costs $0 at checkout. Try each code. Remove an item and check that the gift disappears below $75. Stop before payment. If the gift shows a price, pause the offer and check the rule and discount settings.</p>
 """)
 
-page("help-import-pairings.html", "Moving from another cart app: import your pairings", "Bring your product pairings from another Shopify cart or upsell app into MorePerCart with a CSV file.", """
-<h1>Moving from another cart app: import your pairings</h1>
-<p>If your current cart or upsell app can export its product pairings, or you keep them in a spreadsheet, you can import them in one step.</p>
+page("help-import-pairings.html", "Import product suggestions from a spreadsheet", "Bring your product pairings from another Shopify cart or upsell app into MorePerCart with a CSV file.", """
+<h1>Import product suggestions from a spreadsheet</h1>
+<p>Already have a list of products that go together? Save it as a CSV file. You can also use an export from another cart app.</p>
 <h2>1. Make the CSV file</h2>
 <p>One row per product, two columns:</p>
 <ul class="list">
 <li><b>Column 1</b>: the product in the cart.</li>
 <li><b>Column 2</b>: the products to suggest, separated by <code>;</code> if there are several (up to 10).</li>
 </ul>
-<p>Write products as their handle (the end of the product link), the full product link, or the product ID. A header row is fine.</p>
+<p>Use the end of a product link (its handle), the full link or the product ID. You can include column names. In this example, someone buying house blend sees a dripper and paper filters.</p>
 <pre class="code">Product in cart,Suggest
 house-blend,pour-over-dripper;paper-filters
 https://your-store.com/products/stoneware-mug,house-blend</pre>
-<p>Download the same example from the Offers page with <b>Download an example file</b>.</p>
+<p>On the Offers page, select <b>Download an example file</b>.</p>
 <h2>2. Import it</h2>
 <p>Offers → <b>Bring pairings from another app</b> → choose the file → <b>Import pairings</b>. Each product becomes a <b>paused</b> “Pairs well with” offer, so nothing changes on your store until you check them and switch them on.</p>
-<p>Rows that couldn't be used are listed with the reason, for example a product that isn't in your store or isn't active.</p>
+<p>If a row fails, you’ll see why. For example, a product may be missing or inactive.</p>
 <h2>3. Switch off the old app</h2>
-<p>Turn off the other app's cart or upsell embed in your theme editor (App embeds), so two drawers don't open. MorePerCart's Home page warns you if it sees another cart app switched on.</p>
+<p>In the theme editor, open App embeds and switch off the old cart. Otherwise shoppers may see two carts open. Check Home for warnings about other cart apps.</p>
 """)
 
 page("help-languages.html", "Languages and currencies", "MorePerCart's shopper languages, translations and multi-currency support.", """
 <h1>Languages and currencies</h1>
 <h2>For shoppers</h2>
-<p>The cart drawer's built-in wording comes in English, Spanish, French, German, Italian, Portuguese and Dutch, and follows your store's language. Change any wording in Settings, and add a translation for each language your store sells in. Wording you change yourself is never overwritten.</p>
+<p>A shopper browsing your store in French sees the cart in French. The cart also supports English, Spanish, German, Italian, Portuguese and Dutch. In Settings, edit the text and add translations for each store language. Your edits stay in place.</p>
 <h2>Currencies</h2>
-<p>Amounts in the drawer, the free-shipping bar and gift goals follow the shopper's currency when you sell in several currencies with Shopify Markets.</p>
+<p>If you sell in multiple currencies with Shopify Markets, a shopper paying in euros sees prices, free shipping amounts and gift goals in euros too.</p>
 <h2>For you</h2>
 <p>The MorePerCart admin is available in English, Spanish, French and German and follows your Shopify admin language.</p>
 """)
 
 page("help-drawer-not-showing.html", "The cart drawer isn't showing", "Troubleshooting when the MorePerCart cart drawer doesn't open on your Shopify store.", """
 <h1>The cart drawer isn't showing</h1>
-<p>Work through these in order. MorePerCart's Home page also checks most of them for you.</p>
+<p>Start on the app’s Home page. It checks most of these settings for you.</p>
 <ol class="list">
 <li><b>Is the app embed on?</b> Theme editor → App embeds → MorePerCart cart drawer must be switched on, in your <b>published</b> theme. Publishing a new theme needs it switched on again.</li>
-<li><b>Is preview mode on?</b> In Cart drawer → Show to, check whether you selected Theme editor and preview link. Open the preview link in the same tab or use the theme editor.</li>
-<li><b>Is another cart app on?</b> Two cart drawers can fight over the cart. Turn off the one you don't want in App embeds.</li>
+<li><b>Is preview mode on?</b> Under Cart drawer → Show to, check for “Theme editor and preview link”. If selected, the drawer appears only in the editor or in the tab where you opened the link.</li>
+<li><b>Is another cart app on?</b> If two carts open, turn off the one you don’t want under App embeds.</li>
 <li><b>Does the drawer setting allow it?</b> Settings → the cart drawer must be on.</li>
-<li><b>Still nothing?</b> Your theme's own cart takes over whenever MorePerCart can't run, so shoppers can always buy. Email <a href="mailto:help@morepercart.com">help@morepercart.com</a> with your store address and we'll reply within 1 business day.</li>
+<li><b>Still nothing?</b> If MorePerCart can’t run, check that your store’s original cart opens and lets you check out. Still stuck? Email <a href="mailto:help@morepercart.com">help@morepercart.com</a> with your store address and we'll reply within 1 business day.</li>
 </ol>
 """)
 
-page("compare.html", "What to compare in a cart upsell app", "A practical checklist for choosing a Shopify cart drawer and upsell app: pricing model, speed, theme fit, checkout safety, data, support and switching.", """
-<h1>What to compare in a cart upsell app</h1>
-<p>Most cart upsell apps look alike in screenshots. These are the differences that matter after you install. We've written down where MorePerCart stands on each, so you can compare like for like.</p>
+page("compare.html", "How to choose a Shopify cart app", "A practical checklist for choosing a Shopify cart drawer and upsell app: pricing model, speed, theme fit, checkout safety, data, support and switching.", """
+<h1>How to choose a Shopify cart app</h1>
+<p>Try the same order in each app. Add an item, apply a discount and open checkout. Then compare the cost, setup and support.</p>
 <h2>1. How you pay</h2>
-<p>Some apps charge a flat monthly price; others take a share of the revenue they help create, which grows with your store. Work out both at your expected volume. <b>MorePerCart:</b> flat monthly plans billed by Shopify, never a percentage of sales.</p>
+<p>Compare monthly fees at your usual sales volume. If an app takes 1% of $5,000 in sales, that costs $50. <b>MorePerCart:</b> flat monthly plans billed by Shopify, never a percentage of sales.</p>
 <h2>2. Speed</h2>
 <p>Ask how large the storefront script is and when it loads. Test your store's speed with the app on and off. <b>MorePerCart:</b> the cart scripts load after the page. The drawer opens as an overlay.</p>
 <h2>3. Fit with your theme</h2>
-<p>Look for theme app extensions (nothing left in your theme after uninstalling) and for styling that matches your fonts and colours. <b>MorePerCart:</b> theme app extensions only, with “Match my theme” in one click.</p>
+<p>Check whether the cart matches your store and whether removing the app leaves code behind. <b>MorePerCart:</b> choose “Match my theme” to copy your store’s look. Shopify removes the app’s theme extensions when you uninstall.</p>
 <h2>4. What happens when something breaks</h2>
-<p>A cart app sits between shoppers and checkout. Ask what shoppers see if the app fails. <b>MorePerCart:</b> test the theme cart fallback and review the status on Home.</p>
+<p>A cart app sits between shoppers and checkout. Ask what shoppers see if the app fails. <b>MorePerCart:</b> check the Home page for warnings. Test that your store’s original cart opens if the app can’t run.</p>
 <h2>5. Shopper data</h2>
-<p>Check what the app stores about your customers. <b>MorePerCart:</b> order reporting uses order details. Optional signups can send consented contact information to Shopify or Klaviyo. See the <a href="privacy.html">Privacy Policy</a>.</p>
+<p>Check what the app stores about your customers. <b>MorePerCart:</b> reports use order details. Shoppers who opt in can share contact details with Shopify or Klaviyo. See the <a href="privacy.html">Privacy Policy</a>.</p>
 <h2>6. Support</h2>
 <p>Look at recent reviews for reply times and how bugs were handled. <b>MorePerCart:</b> real people in Arizona reply within 1 business day, usually much sooner. In-app help and free setup calls are available.</p>
 <h2>7. Switching</h2>
-<p>Ask how you get your setup in and out. <b>MorePerCart:</b> import product pairings from a CSV (<a href="help-import-pairings.html">how</a>), and copy settings between your stores.</p>
+<p>Can you reuse the products you already recommend together? <b>MorePerCart:</b> import product pairings from a CSV (<a href="help-import-pairings.html">how</a>), and copy settings between your stores.</p>
 <h2>8. Try before shoppers see it</h2>
 <p><b>MorePerCart:</b> preview the drawer in the theme editor or share a link with testers. Anyone with that link can view it. <a href="help-getting-started.html">Review preview limits</a> before testing.</p>
 """)
@@ -221,9 +221,11 @@ for slug, (title, desc, body) in PAGES.items():
         body += """
 <h2>Which offer fits your cart?</h2>
 <p>Start with the decision your shopper is making. If they have a camera in their cart, suggest a compatible memory card. If they regularly buy several packs of film, show a quantity break instead.</p>
-<p>For a threshold offer, try a cart just below the target. At $62 with a $75 free gift threshold, the shopper needs another $13. Make that amount clear and check what happens if they remove an item.</p>
-<p>Before launch, <a href="help-free-gifts-and-codes.html">check how gifts work with discount codes</a>. After launch, <a href="help-analytics.html">compare offer results by placement</a> before changing the next offer.</p>
+<p>If a free gift starts at $75, try a $62 cart. The shopper should see that they need $13 more. Remove an item and check that the amount updates.</p>
+<p>Before launch, <a href="help-free-gifts-and-codes.html">check how gifts work with discount codes</a>. After launch, <a href="help-analytics.html">see where shoppers added each item</a> before changing the next offer.</p>
 """
     out = head + meta + rest + EXTRA_CSS + CHROME_TOP + '<main class="band"><div class="doc">\n' + crumb + body.strip() + "\n</div>" + FOOT
+    # Preserve the display name without changing schema identifiers or URLs.
+    out = re.sub(r'<script.*?</script>|MorePerCart(?!™)', lambda m: m[0] if m[0].startswith('<script') else 'MorePerCart™', out, flags=re.S)
     (ROOT / slug).write_text(out)
     print(slug)
