@@ -45,6 +45,7 @@ header.top.hide:not(:has(:focus-visible)){transform:translateY(-100%)}
   nav.main a.btn{position:absolute;top:10px;right:max(5vw,20px);min-height:44px;padding:0 14px}
 }
 @media(max-width:360px){
+  nav.main a.btn.sm{padding-inline:8px}
   nav.main{column-gap:2px}
   nav.main a:not(.btn){font-size:12px;padding-inline:3px}
 }
