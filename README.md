@@ -21,3 +21,7 @@ Run `python3 tools/build_pages.py` after editing a generated help page or the sh
 ## Waitlist, demo, and support copy
 
 The homepage delegates signup and confirmation to the hosted Google Form. The cart demo restores keyboard focus when a control is replaced. Keep the website reply promise aligned with merchant admin Help and use an email request for setup calls. The privacy policy is the source for data-sharing details.
+
+## Shared brand system
+
+Use the [Colton Labs master guidelines](https://github.com/blaberbox/colton-labs-website/tree/main/docs/brand). Keep [brand.css](brand.css) aligned with the studio palette. MorePerCart uses orange for its product accent.

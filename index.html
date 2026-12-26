@@ -8,7 +8,7 @@
 <link rel="canonical" href="https://morepercart.com/">
 <link rel="icon" href="/apple-touch-icon.png" sizes="180x180" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="theme-color" content="#0f2136">
+<meta name="theme-color" content="#0b1530">
 <meta property="og:type" content="website"><meta property="og:site_name" content="MorePerCart">
 <meta property="og:title" content="MorePerCart: every cart, worth a little more">
 <meta property="og:description" content="MorePerCart helps Shopify merchants grow orders with product recommendations, cart rewards, bundles, after-payment offers and offer analytics.">
@@ -18,13 +18,14 @@
 
 <link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <style>@font-face{font-family:Inter;src:url(fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}</style>
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="brand.css?v=brand2">
+<link rel="stylesheet" href="styles.css?v=brand2">
 <style>
 #demo{background:white;border-radius:26px;overflow:hidden;text-align:center;scroll-margin-top:96px}
 #movie{display:block;width:100%;height:auto}
 #motion{font:inherit;font-size:14px;color:#0056ad;background:white;border:0;padding:8px 18px 16px;cursor:pointer}
 #motion:hover{text-decoration:underline}
-</style><link rel="stylesheet" href="motion/tour.css?v=2">
+</style><link rel="stylesheet" href="motion/tour.css?v=brand2">
 <script defer src="motion/tour.js?v=2"></script>
 </head>
 <body>
@@ -41,8 +42,11 @@
 .pill{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--ink);font-size:14px;font-weight:600;padding:7px 14px;border-radius:99px;box-shadow:inset 0 0 0 1px var(--line),var(--shadow)}
 .pill i{width:8px;height:8px;border-radius:50%;background:#ff7a1a;box-shadow:0 0 8px 1px rgba(255,122,26,.7);animation:twinkle 2.4s ease-in-out 2}
 .hero h1{font-size:clamp(38px,4.8vw,60px);letter-spacing:-.04em;margin:18px 0 0;text-wrap:initial}
-.hero h1 em{font-style:normal;background:linear-gradient(90deg,#0071e3,#42a1ec);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,#0058b6,#0071e3);-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero .copy{text-align:center}
+.hero .stage::after,.hero .ring::before,.hero .tw{display:none}
+.hero .ring{box-shadow:0 18px 60px #0b153014}
+.hero .live{background:var(--cl-navy)}
 .hero .sub{font-size:clamp(17px,1.5vw,19px);color:var(--soft);margin:14px auto 0;max-width:32em}
 .gtiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:22px}
 .gt{background:#fff;border-radius:18px;padding:16px 14px 14px;box-shadow:0 1px 6px rgba(0,0,0,.05);display:flex;flex-direction:column;align-items:center;text-align:center}

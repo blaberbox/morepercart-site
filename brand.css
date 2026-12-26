@@ -1,0 +1,15 @@
+/* Colton Labs shared palette, version 2.0 */
+:root {
+  --cl-navy: #0B1530;
+  --cl-blue: #0071E3;
+  --cl-ink: #1D1D1F;
+  --cl-mist: #F5F5F7;
+  --cl-white: #FFFFFF;
+  --cl-orange: #FF7A1A;
+  --cl-mint: #B5F4CC;
+  --cl-success: #08744C;
+  --cl-link: #0066CC;
+  --cl-muted: #505761;
+  --cl-rule: #D2D2D7;
+  --cl-font: Inter, Arial, sans-serif;
+}

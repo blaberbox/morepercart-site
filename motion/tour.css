@@ -64,3 +64,7 @@
 .tour .word{display:block;line-height:44px}
 .tour h1,.tour h2{text-wrap:balance}
 .legal a{text-decoration:underline;text-underline-offset:3px}
+
+.tour{--tone:var(--cl-link);color:var(--cl-ink);background:var(--cl-mist)}
+.tour :is(h1,h2,.word){color:var(--cl-navy)}
+.tour .word span{color:var(--cl-orange)}
